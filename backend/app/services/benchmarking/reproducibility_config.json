@@ -1,0 +1,54 @@
+{
+  "experiment_name": "AI-Powered Research Paper Assistant - Prompting Framework Evaluation",
+  "version": "1.0.0",
+  "seed": 42,
+  "num_papers": 100,
+  "temperature": 0.3,
+  "top_p": 0.95,
+  "model_configurations": {
+    "primary_model": "gpt-4o-mini",
+    "fallback_synthesizer": "StrategyDistinctFallbackSynthesizer"
+  },
+  "strategies_evaluated": [
+    "Zero-Shot",
+    "Basic",
+    "Chain-of-Thought",
+    "Few-Shot",
+    "Proposed Reusable Structured Prompting Framework"
+  ],
+  "ground_truth_fields": [
+    "paper_id",
+    "title",
+    "authors",
+    "year",
+    "domain",
+    "abstract",
+    "summary",
+    "problem_statement",
+    "objectives",
+    "methodology",
+    "dataset_used",
+    "evaluation_metrics",
+    "results",
+    "contributions",
+    "limitations",
+    "future_work"
+  ],
+  "metrics_evaluated": [
+    "Precision",
+    "Recall",
+    "F1 Score",
+    "ROUGE-1",
+    "ROUGE-2",
+    "ROUGE-L",
+    "Semantic Similarity",
+    "Completeness Score",
+    "Consistency Score",
+    "Hallucination Rate",
+    "Schema Adherence Score",
+    "Structural Reliability Score",
+    "Latency MS",
+    "Token Usage",
+    "Estimated Cost USD"
+  ]
+}

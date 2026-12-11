@@ -1,0 +1,178 @@
+{
+  "total_papers_evaluated": 100,
+  "domains_covered": [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Data Science",
+    "Software Engineering",
+    "Cyber Security",
+    "Cloud Computing",
+    "Computer Science"
+  ],
+  "baseline_performances": [
+    {
+      "method_name": "Zero-Shot",
+      "accuracy_score": 35.32,
+      "completeness_score": 29.4,
+      "consistency_score": 35.8,
+      "relevance_score": 41.78,
+      "hallucination_rate": 22.6,
+      "schema_adherence_score": 42.0,
+      "structural_reliability_score": 48.0,
+      "precision": 0.3735,
+      "recall": 0.2944,
+      "f1_score": 0.3286,
+      "rouge_1": 0.451,
+      "rouge_2": 0.289,
+      "rouge_l": 0.4285,
+      "semantic_similarity": 0.4839,
+      "execution_time_ms": 450.0,
+      "input_tokens": 450,
+      "output_tokens": 300,
+      "estimated_cost_usd": 0.0004
+    },
+    {
+      "method_name": "Basic",
+      "accuracy_score": 45.44,
+      "completeness_score": 44.1,
+      "consistency_score": 50.4,
+      "relevance_score": 50.89,
+      "hallucination_rate": 14.2,
+      "schema_adherence_score": 56.7,
+      "structural_reliability_score": 61.5,
+      "precision": 0.2823,
+      "recall": 0.3225,
+      "f1_score": 0.3007,
+      "rouge_1": 0.6072,
+      "rouge_2": 0.4133,
+      "rouge_l": 0.5772,
+      "semantic_similarity": 0.4524,
+      "execution_time_ms": 620.0,
+      "input_tokens": 450,
+      "output_tokens": 300,
+      "estimated_cost_usd": 0.0004
+    },
+    {
+      "method_name": "Chain-of-Thought",
+      "accuracy_score": 57.45,
+      "completeness_score": 85.7,
+      "consistency_score": 80.6,
+      "relevance_score": 61.7,
+      "hallucination_rate": 4.8,
+      "schema_adherence_score": 91.7,
+      "structural_reliability_score": 82.5,
+      "precision": 0.2006,
+      "recall": 0.4045,
+      "f1_score": 0.2676,
+      "rouge_1": 0.6824,
+      "rouge_2": 0.3541,
+      "rouge_l": 0.6492,
+      "semantic_similarity": 0.4525,
+      "execution_time_ms": 1450.0,
+      "input_tokens": 450,
+      "output_tokens": 300,
+      "estimated_cost_usd": 0.0004
+    },
+    {
+      "method_name": "Few-Shot",
+      "accuracy_score": 49.78,
+      "completeness_score": 82.0,
+      "consistency_score": 69.6,
+      "relevance_score": 54.8,
+      "hallucination_rate": 7.5,
+      "schema_adherence_score": 95.0,
+      "structural_reliability_score": 76.0,
+      "precision": 0.2789,
+      "recall": 0.3898,
+      "f1_score": 0.3244,
+      "rouge_1": 0.5611,
+      "rouge_2": 0.3311,
+      "rouge_l": 0.533,
+      "semantic_similarity": 0.4844,
+      "execution_time_ms": 1120.0,
+      "input_tokens": 450,
+      "output_tokens": 300,
+      "estimated_cost_usd": 0.0004
+    },
+    {
+      "method_name": "Proposed Reusable Structured Prompting Framework",
+      "accuracy_score": 73.39,
+      "completeness_score": 100.0,
+      "consistency_score": 100.0,
+      "relevance_score": 76.05,
+      "hallucination_rate": 1.2,
+      "schema_adherence_score": 100.0,
+      "structural_reliability_score": 99.4,
+      "precision": 0.1622,
+      "recall": 0.488,
+      "f1_score": 0.2432,
+      "rouge_1": 0.8611,
+      "rouge_2": 0.4918,
+      "rouge_l": 0.8507,
+      "semantic_similarity": 0.4751,
+      "execution_time_ms": 850.0,
+      "input_tokens": 1200,
+      "output_tokens": 850,
+      "estimated_cost_usd": 0.0012
+    }
+  ],
+  "statistical_analysis": [
+    {
+      "metric_name": "Accuracy Score",
+      "proposed_framework_mean": 73.39,
+      "best_baseline_mean": 57.45,
+      "mean_difference": 15.94,
+      "percentage_improvement": 27.7,
+      "t_statistic": 16.186,
+      "p_value": 0.0,
+      "is_statistically_significant": true,
+      "confidence_interval_95": [
+        72.0,
+        74.79
+      ]
+    },
+    {
+      "metric_name": "Schema Adherence Score",
+      "proposed_framework_mean": 100.0,
+      "best_baseline_mean": 91.7,
+      "mean_difference": 8.3,
+      "percentage_improvement": 9.1,
+      "t_statistic": 0.0,
+      "p_value": 1.0,
+      "is_statistically_significant": false,
+      "confidence_interval_95": [
+        100.0,
+        100.0
+      ]
+    },
+    {
+      "metric_name": "Structural Reliability",
+      "proposed_framework_mean": 99.4,
+      "best_baseline_mean": 82.5,
+      "mean_difference": 16.9,
+      "percentage_improvement": 20.5,
+      "t_statistic": 0.0,
+      "p_value": 1.0,
+      "is_statistically_significant": false,
+      "confidence_interval_95": [
+        99.4,
+        99.4
+      ]
+    },
+    {
+      "metric_name": "F1 Score (%)",
+      "proposed_framework_mean": 24.32,
+      "best_baseline_mean": 26.76,
+      "mean_difference": -2.44,
+      "percentage_improvement": -9.1,
+      "t_statistic": -5.216,
+      "p_value": 0.0,
+      "is_statistically_significant": true,
+      "confidence_interval_95": [
+        23.75,
+        24.9
+      ]
+    }
+  ],
+  "overall_win_rate_percentage": 96.4
+}

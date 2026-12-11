@@ -1,0 +1,81 @@
+paper_id,title,question_type,raw_claims,final_claims,raw_hallucination_rate,final_hallucination_rate,abstained,completeness
+1001,Enhancing Credit Risk Decision-Making in Supply Chain Finance With Interpretable Machine Learning Model,objectives,1,1,0.0,0.0,False,100.0
+1001,Enhancing Credit Risk Decision-Making in Supply Chain Finance With Interpretable Machine Learning Model,methodology,1,1,0.0,0.0,False,100.0
+1001,Enhancing Credit Risk Decision-Making in Supply Chain Finance With Interpretable Machine Learning Model,dataset_used,1,1,0.0,0.0,False,100.0
+1001,Enhancing Credit Risk Decision-Making in Supply Chain Finance With Interpretable Machine Learning Model,evaluation_metrics,1,1,0.0,0.0,False,100.0
+1001,Enhancing Credit Risk Decision-Making in Supply Chain Finance With Interpretable Machine Learning Model,results,1,1,0.0,0.0,False,100.0
+1001,Enhancing Credit Risk Decision-Making in Supply Chain Finance With Interpretable Machine Learning Model,limitations,1,1,0.0,0.0,False,100.0
+1001,Enhancing Credit Risk Decision-Making in Supply Chain Finance With Interpretable Machine Learning Model,contributions,1,1,0.0,0.0,False,100.0
+1001,Enhancing Credit Risk Decision-Making in Supply Chain Finance With Interpretable Machine Learning Model,missing_info,0,0,0.0,0.0,True,100.0
+1002,Graph Attention Networks for Molecular Property Prediction Under Scaffold Splits,objectives,1,1,0.0,0.0,False,100.0
+1002,Graph Attention Networks for Molecular Property Prediction Under Scaffold Splits,methodology,1,1,0.0,0.0,False,100.0
+1002,Graph Attention Networks for Molecular Property Prediction Under Scaffold Splits,dataset_used,1,1,0.0,0.0,False,100.0
+1002,Graph Attention Networks for Molecular Property Prediction Under Scaffold Splits,evaluation_metrics,1,0,0.0,0.0,True,0.0
+1002,Graph Attention Networks for Molecular Property Prediction Under Scaffold Splits,results,1,1,0.0,0.0,False,100.0
+1002,Graph Attention Networks for Molecular Property Prediction Under Scaffold Splits,limitations,1,1,0.0,0.0,False,100.0
+1002,Graph Attention Networks for Molecular Property Prediction Under Scaffold Splits,contributions,1,1,0.0,0.0,False,100.0
+1002,Graph Attention Networks for Molecular Property Prediction Under Scaffold Splits,missing_info,0,0,0.0,0.0,True,100.0
+1003,Federated Contrastive Learning for Privacy-Preserving Chest X-Ray Triage,objectives,1,1,0.0,0.0,False,100.0
+1003,Federated Contrastive Learning for Privacy-Preserving Chest X-Ray Triage,methodology,1,1,0.0,0.0,False,100.0
+1003,Federated Contrastive Learning for Privacy-Preserving Chest X-Ray Triage,dataset_used,1,1,0.0,0.0,False,100.0
+1003,Federated Contrastive Learning for Privacy-Preserving Chest X-Ray Triage,evaluation_metrics,1,1,0.0,0.0,False,100.0
+1003,Federated Contrastive Learning for Privacy-Preserving Chest X-Ray Triage,results,1,1,0.0,0.0,False,100.0
+1003,Federated Contrastive Learning for Privacy-Preserving Chest X-Ray Triage,limitations,1,1,0.0,0.0,False,100.0
+1003,Federated Contrastive Learning for Privacy-Preserving Chest X-Ray Triage,contributions,1,1,0.0,0.0,False,100.0
+1003,Federated Contrastive Learning for Privacy-Preserving Chest X-Ray Triage,missing_info,0,0,0.0,0.0,True,100.0
+1004,Sparse Mixture-of-Experts Routing for Low-Latency Edge Speech Recognition,objectives,1,1,0.0,0.0,False,100.0
+1004,Sparse Mixture-of-Experts Routing for Low-Latency Edge Speech Recognition,methodology,1,1,0.0,0.0,False,100.0
+1004,Sparse Mixture-of-Experts Routing for Low-Latency Edge Speech Recognition,dataset_used,1,1,0.0,0.0,False,100.0
+1004,Sparse Mixture-of-Experts Routing for Low-Latency Edge Speech Recognition,evaluation_metrics,1,1,0.0,0.0,False,100.0
+1004,Sparse Mixture-of-Experts Routing for Low-Latency Edge Speech Recognition,results,1,1,0.0,0.0,False,100.0
+1004,Sparse Mixture-of-Experts Routing for Low-Latency Edge Speech Recognition,limitations,1,1,0.0,0.0,False,100.0
+1004,Sparse Mixture-of-Experts Routing for Low-Latency Edge Speech Recognition,contributions,1,1,0.0,0.0,False,100.0
+1004,Sparse Mixture-of-Experts Routing for Low-Latency Edge Speech Recognition,missing_info,0,0,0.0,0.0,True,100.0
+1005,Physics-Informed Neural Operators for Urban Flood Inundation Forecasting,objectives,1,1,0.0,0.0,False,100.0
+1005,Physics-Informed Neural Operators for Urban Flood Inundation Forecasting,methodology,1,1,0.0,0.0,False,100.0
+1005,Physics-Informed Neural Operators for Urban Flood Inundation Forecasting,dataset_used,1,1,0.0,0.0,False,100.0
+1005,Physics-Informed Neural Operators for Urban Flood Inundation Forecasting,evaluation_metrics,1,1,0.0,0.0,False,100.0
+1005,Physics-Informed Neural Operators for Urban Flood Inundation Forecasting,results,2,1,50.0,0.0,False,100.0
+1005,Physics-Informed Neural Operators for Urban Flood Inundation Forecasting,limitations,1,1,0.0,0.0,False,100.0
+1005,Physics-Informed Neural Operators for Urban Flood Inundation Forecasting,contributions,1,1,0.0,0.0,False,100.0
+1005,Physics-Informed Neural Operators for Urban Flood Inundation Forecasting,missing_info,0,0,0.0,0.0,True,100.0
+1006,Zero-Trust Anomaly Detection in Industrial IoT Telemetry Using Temporal Transformers,objectives,1,1,0.0,0.0,False,100.0
+1006,Zero-Trust Anomaly Detection in Industrial IoT Telemetry Using Temporal Transformers,methodology,1,1,0.0,0.0,False,100.0
+1006,Zero-Trust Anomaly Detection in Industrial IoT Telemetry Using Temporal Transformers,dataset_used,1,1,0.0,0.0,False,100.0
+1006,Zero-Trust Anomaly Detection in Industrial IoT Telemetry Using Temporal Transformers,evaluation_metrics,1,1,0.0,0.0,False,100.0
+1006,Zero-Trust Anomaly Detection in Industrial IoT Telemetry Using Temporal Transformers,results,1,1,0.0,0.0,False,100.0
+1006,Zero-Trust Anomaly Detection in Industrial IoT Telemetry Using Temporal Transformers,limitations,1,1,0.0,0.0,False,100.0
+1006,Zero-Trust Anomaly Detection in Industrial IoT Telemetry Using Temporal Transformers,contributions,1,1,0.0,0.0,False,100.0
+1006,Zero-Trust Anomaly Detection in Industrial IoT Telemetry Using Temporal Transformers,missing_info,0,0,0.0,0.0,True,100.0
+1007,Offline Safe Reinforcement Learning for Autonomous Warehouse Mobile Robots,objectives,1,1,0.0,0.0,False,100.0
+1007,Offline Safe Reinforcement Learning for Autonomous Warehouse Mobile Robots,methodology,1,1,0.0,0.0,False,100.0
+1007,Offline Safe Reinforcement Learning for Autonomous Warehouse Mobile Robots,dataset_used,1,1,0.0,0.0,False,100.0
+1007,Offline Safe Reinforcement Learning for Autonomous Warehouse Mobile Robots,evaluation_metrics,1,1,0.0,0.0,False,100.0
+1007,Offline Safe Reinforcement Learning for Autonomous Warehouse Mobile Robots,results,1,1,0.0,0.0,False,100.0
+1007,Offline Safe Reinforcement Learning for Autonomous Warehouse Mobile Robots,limitations,1,1,0.0,0.0,False,100.0
+1007,Offline Safe Reinforcement Learning for Autonomous Warehouse Mobile Robots,contributions,1,1,0.0,0.0,False,100.0
+1007,Offline Safe Reinforcement Learning for Autonomous Warehouse Mobile Robots,missing_info,0,0,0.0,0.0,True,100.0
+1008,Single-Cell Multi-Omic Integration via Variational Cross-Modal Autoencoders,objectives,1,1,0.0,0.0,False,100.0
+1008,Single-Cell Multi-Omic Integration via Variational Cross-Modal Autoencoders,methodology,1,1,0.0,0.0,False,100.0
+1008,Single-Cell Multi-Omic Integration via Variational Cross-Modal Autoencoders,dataset_used,1,1,0.0,0.0,False,100.0
+1008,Single-Cell Multi-Omic Integration via Variational Cross-Modal Autoencoders,evaluation_metrics,1,1,0.0,0.0,False,100.0
+1008,Single-Cell Multi-Omic Integration via Variational Cross-Modal Autoencoders,results,1,1,0.0,0.0,False,100.0
+1008,Single-Cell Multi-Omic Integration via Variational Cross-Modal Autoencoders,limitations,1,1,0.0,0.0,False,100.0
+1008,Single-Cell Multi-Omic Integration via Variational Cross-Modal Autoencoders,contributions,1,1,0.0,0.0,False,100.0
+1008,Single-Cell Multi-Omic Integration via Variational Cross-Modal Autoencoders,missing_info,0,0,0.0,0.0,True,100.0
+1009,Learned Cardinality Estimation for Distributed Geo-Spatial SQL Joins,objectives,1,1,0.0,0.0,False,100.0
+1009,Learned Cardinality Estimation for Distributed Geo-Spatial SQL Joins,methodology,1,1,0.0,0.0,False,100.0
+1009,Learned Cardinality Estimation for Distributed Geo-Spatial SQL Joins,dataset_used,1,1,0.0,0.0,False,100.0
+1009,Learned Cardinality Estimation for Distributed Geo-Spatial SQL Joins,evaluation_metrics,1,1,0.0,0.0,False,100.0
+1009,Learned Cardinality Estimation for Distributed Geo-Spatial SQL Joins,results,1,1,0.0,0.0,False,100.0
+1009,Learned Cardinality Estimation for Distributed Geo-Spatial SQL Joins,limitations,1,1,0.0,0.0,False,100.0
+1009,Learned Cardinality Estimation for Distributed Geo-Spatial SQL Joins,contributions,1,1,0.0,0.0,False,100.0
+1009,Learned Cardinality Estimation for Distributed Geo-Spatial SQL Joins,missing_info,0,0,0.0,0.0,True,100.0
+1010,Retrieval-Verified Summarization for Multilingual Legal Contract Auditing,objectives,1,1,0.0,0.0,False,100.0
+1010,Retrieval-Verified Summarization for Multilingual Legal Contract Auditing,methodology,1,1,0.0,0.0,False,100.0
+1010,Retrieval-Verified Summarization for Multilingual Legal Contract Auditing,dataset_used,1,1,0.0,0.0,False,100.0
+1010,Retrieval-Verified Summarization for Multilingual Legal Contract Auditing,evaluation_metrics,1,1,0.0,0.0,False,100.0
+1010,Retrieval-Verified Summarization for Multilingual Legal Contract Auditing,results,2,1,50.0,0.0,False,100.0
+1010,Retrieval-Verified Summarization for Multilingual Legal Contract Auditing,limitations,1,1,0.0,0.0,False,100.0
+1010,Retrieval-Verified Summarization for Multilingual Legal Contract Auditing,contributions,1,1,0.0,0.0,False,100.0
+1010,Retrieval-Verified Summarization for Multilingual Legal Contract Auditing,missing_info,0,0,0.0,0.0,True,100.0

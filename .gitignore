@@ -1,0 +1,40 @@
+# Secrets & Environment
+.env
+backend/.env
+frontend/.env
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+*.log
+*.tmp
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+build/
+.vite/
+
+# Local SQLite DBs & Runtime Uploads
+backend/*.db
+*.sqlite
+*.sqlite3
+backend/uploads/
+
+# Large 1,000-paper raw PDFs/texts (>2 GB exceeds GitHub limits; manifest/metadata/reports are tracked)
+dataset/evaluation_1000/papers/
+dataset/evaluation_1000/extracted_text/
+
+# IDE
+.idea/
+.vscode/

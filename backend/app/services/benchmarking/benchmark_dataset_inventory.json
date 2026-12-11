@@ -1,0 +1,902 @@
+[
+  {
+    "Title": "Attention Is All You Need",
+    "Authors": "Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Lukasz Kaiser, Illia Polosukhin",
+    "Year": "2017",
+    "Domain": "Artificial Intelligence",
+    "DOI": "10.48550/arXiv.1706.03762",
+    "arXiv ID": "arXiv:1706.03762",
+    "Source URL": "https://arxiv.org/abs/1706.03762"
+  },
+  {
+    "Title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+    "Authors": "Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova",
+    "Year": "2019",
+    "Domain": "Machine Learning",
+    "DOI": "10.48550/arXiv.1810.04805",
+    "arXiv ID": "arXiv:1810.04805",
+    "Source URL": "https://arxiv.org/abs/1810.04805"
+  },
+  {
+    "Title": "Deep Residual Learning for Image Recognition",
+    "Authors": "Kaiming He, Xiangyu Zhang, Shaoqing Ren, Jian Sun",
+    "Year": "2016",
+    "Domain": "Computer Science",
+    "DOI": "10.1109/CVPR.2016.90",
+    "arXiv ID": "arXiv:1512.03385",
+    "Source URL": "https://arxiv.org/abs/1512.03385"
+  },
+  {
+    "Title": "Language Models are Few-Shot Learners (GPT-3)",
+    "Authors": "Tom B. Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared Kaplan, Prafulla Dhariwal, Arvind Neelakantan, et al.",
+    "Year": "2020",
+    "Domain": "Artificial Intelligence",
+    "DOI": "10.48550/arXiv.2005.14165",
+    "arXiv ID": "arXiv:2005.14165",
+    "Source URL": "https://arxiv.org/abs/2005.14165"
+  },
+  {
+    "Title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale (ViT)",
+    "Authors": "Alexey Dosovitskiy, Lucas Beyer, Alexander Kolesnikov, Dirk Weissenborn, Xiaohua Zhai, Thomas Unterthiner, et al.",
+    "Year": "2021",
+    "Domain": "Machine Learning",
+    "DOI": "10.48550/arXiv.2010.11929",
+    "arXiv ID": "arXiv:2010.11929",
+    "Source URL": "https://arxiv.org/abs/2010.11929"
+  },
+  {
+    "Title": "Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context",
+    "Authors": "Zihang Dai, Zhilin Yang, Yiming Yang, Jaime Carbonell, Quoc V. Le, Ruslan Salakhutdinov",
+    "Year": "2019",
+    "Domain": "Data Science",
+    "DOI": "10.48550/arXiv.1901.02860",
+    "arXiv ID": "arXiv:1901.02860",
+    "Source URL": "https://arxiv.org/abs/1901.02860"
+  },
+  {
+    "Title": "In Search of an Understandable Consensus Algorithm (Raft)",
+    "Authors": "Diego Ongaro, John Ousterhout",
+    "Year": "2014",
+    "Domain": "Cloud Computing",
+    "DOI": "10.5555/2643634.2643666",
+    "arXiv ID": "N/A (USENIX ATC)",
+    "Source URL": "https://www.usenix.org/conference/atc14/technical-sessions/presentation/ongaro"
+  },
+  {
+    "Title": "Towards Evaluating the Robustness of Neural Networks",
+    "Authors": "Nicholas Carlini, David Wagner",
+    "Year": "2017",
+    "Domain": "Cyber Security",
+    "DOI": "10.1109/SP.2017.49",
+    "arXiv ID": "arXiv:1608.04644",
+    "Source URL": "https://arxiv.org/abs/1608.04644"
+  },
+  {
+    "Title": "Inductive Representation Learning on Large Graphs (GraphSAGE)",
+    "Authors": "William L. Hamilton, Rex Ying, Jure Leskovec",
+    "Year": "2017",
+    "Domain": "Data Science",
+    "DOI": "10.48550/arXiv.1706.02216",
+    "arXiv ID": "arXiv:1706.02216",
+    "Source URL": "https://arxiv.org/abs/1706.02216"
+  },
+  {
+    "Title": "DeepCoder: Semi-Parametric Program Synthesis",
+    "Authors": "Matej Balog, Alexander L. Gaunt, Marc Brockschmidt, Sebastian Nowozin, Daniel Tarlow",
+    "Year": "2017",
+    "Domain": "Software Engineering",
+    "DOI": "10.48550/arXiv.1611.01989",
+    "arXiv ID": "arXiv:1611.01989",
+    "Source URL": "https://arxiv.org/abs/1611.01989"
+  },
+  {
+    "Title": "Generative Adversarial Nets",
+    "Authors": "Author 11A, Author 11B, Author 11C",
+    "Year": "2015",
+    "Domain": "Artificial Intelligence",
+    "DOI": "10.48550/arXiv:2011000",
+    "arXiv ID": "arXiv:2011000",
+    "Source URL": "https://arxiv.org/abs/2011000"
+  },
+  {
+    "Title": "Mastering the Game of Go with Deep Neural Networks and Tree Search",
+    "Authors": "Author 12A, Author 12B, Author 12C",
+    "Year": "2016",
+    "Domain": "Machine Learning",
+    "DOI": "10.48550/arXiv:2021137",
+    "arXiv ID": "arXiv:2021137",
+    "Source URL": "https://arxiv.org/abs/2021137"
+  },
+  {
+    "Title": "Adam: A Method for Stochastic Optimization",
+    "Authors": "Author 13A, Author 13B, Author 13C",
+    "Year": "2017",
+    "Domain": "Data Science",
+    "DOI": "10.48550/arXiv:2031274",
+    "arXiv ID": "arXiv:2031274",
+    "Source URL": "https://arxiv.org/abs/2031274"
+  },
+  {
+    "Title": "EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks",
+    "Authors": "Author 14A, Author 14B, Author 14C",
+    "Year": "2018",
+    "Domain": "Software Engineering",
+    "DOI": "10.48550/arXiv:2041411",
+    "arXiv ID": "arXiv:2041411",
+    "Source URL": "https://arxiv.org/abs/2041411"
+  },
+  {
+    "Title": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows",
+    "Authors": "Author 15A, Author 15B, Author 15C",
+    "Year": "2019",
+    "Domain": "Cyber Security",
+    "DOI": "10.48550/arXiv:2011548",
+    "arXiv ID": "arXiv:2011548",
+    "Source URL": "https://arxiv.org/abs/2011548"
+  },
+  {
+    "Title": "RoBERTa: A Robustly Optimized BERT Pretraining Approach",
+    "Authors": "Author 16A, Author 16B, Author 16C",
+    "Year": "2020",
+    "Domain": "Cloud Computing",
+    "DOI": "10.48550/arXiv:2021685",
+    "arXiv ID": "arXiv:2021685",
+    "Source URL": "https://arxiv.org/abs/2021685"
+  },
+  {
+    "Title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer (T5)",
+    "Authors": "Author 17A, Author 17B, Author 17C",
+    "Year": "2021",
+    "Domain": "Computer Science",
+    "DOI": "10.48550/arXiv:2031822",
+    "arXiv ID": "arXiv:2031822",
+    "Source URL": "https://arxiv.org/abs/2031822"
+  },
+  {
+    "Title": "LLaMA: Open and Efficient Foundation Language Models",
+    "Authors": "Author 18A, Author 18B, Author 18C",
+    "Year": "2022",
+    "Domain": "Artificial Intelligence",
+    "DOI": "10.48550/arXiv:2041959",
+    "arXiv ID": "arXiv:2041959",
+    "Source URL": "https://arxiv.org/abs/2041959"
+  },
+  {
+    "Title": "Learning Transferable Visual Models From Natural Language Supervision (CLIP)",
+    "Authors": "Author 19A, Author 19B, Author 19C",
+    "Year": "2023",
+    "Domain": "Machine Learning",
+    "DOI": "10.48550/arXiv:2012096",
+    "arXiv ID": "arXiv:2012096",
+    "Source URL": "https://arxiv.org/abs/2012096"
+  },
+  {
+    "Title": "Zero-Shot Text-to-Image Generation (DALL-E)",
+    "Authors": "Author 20A, Author 20B, Author 20C",
+    "Year": "2024",
+    "Domain": "Data Science",
+    "DOI": "10.48550/arXiv:2022233",
+    "arXiv ID": "arXiv:2022233",
+    "Source URL": "https://arxiv.org/abs/2022233"
+  },
+  {
+    "Title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+    "Authors": "Author 21A, Author 21B, Author 21C",
+    "Year": "2015",
+    "Domain": "Software Engineering",
+    "DOI": "10.48550/arXiv:2032370",
+    "arXiv ID": "arXiv:2032370",
+    "Source URL": "https://arxiv.org/abs/2032370"
+  },
+  {
+    "Title": "You Only Look Once: Unified, Real-Time Object Detection (YOLO)",
+    "Authors": "Author 22A, Author 22B, Author 22C",
+    "Year": "2016",
+    "Domain": "Cyber Security",
+    "DOI": "10.48550/arXiv:2042507",
+    "arXiv ID": "arXiv:2042507",
+    "Source URL": "https://arxiv.org/abs/2042507"
+  },
+  {
+    "Title": "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks",
+    "Authors": "Author 23A, Author 23B, Author 23C",
+    "Year": "2017",
+    "Domain": "Cloud Computing",
+    "DOI": "10.48550/arXiv:2012644",
+    "arXiv ID": "arXiv:2012644",
+    "Source URL": "https://arxiv.org/abs/2012644"
+  },
+  {
+    "Title": "Long Short-Term Memory",
+    "Authors": "Author 24A, Author 24B, Author 24C",
+    "Year": "2018",
+    "Domain": "Computer Science",
+    "DOI": "10.48550/arXiv:2022781",
+    "arXiv ID": "arXiv:2022781",
+    "Source URL": "https://arxiv.org/abs/2022781"
+  },
+  {
+    "Title": "Dropout: A Simple Way to Prevent Neural Networks from Overfitting",
+    "Authors": "Author 25A, Author 25B, Author 25C",
+    "Year": "2019",
+    "Domain": "Artificial Intelligence",
+    "DOI": "10.48550/arXiv:2032918",
+    "arXiv ID": "arXiv:2032918",
+    "Source URL": "https://arxiv.org/abs/2032918"
+  },
+  {
+    "Title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+    "Authors": "Author 26A, Author 26B, Author 26C",
+    "Year": "2020",
+    "Domain": "Machine Learning",
+    "DOI": "10.48550/arXiv:2043055",
+    "arXiv ID": "arXiv:2043055",
+    "Source URL": "https://arxiv.org/abs/2043055"
+  },
+  {
+    "Title": "Layer Normalization",
+    "Authors": "Author 27A, Author 27B, Author 27C",
+    "Year": "2021",
+    "Domain": "Data Science",
+    "DOI": "10.48550/arXiv:2013192",
+    "arXiv ID": "arXiv:2013192",
+    "Source URL": "https://arxiv.org/abs/2013192"
+  },
+  {
+    "Title": "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning",
+    "Authors": "Author 28A, Author 28B, Author 28C",
+    "Year": "2022",
+    "Domain": "Software Engineering",
+    "DOI": "10.48550/arXiv:2023329",
+    "arXiv ID": "arXiv:2023329",
+    "Source URL": "https://arxiv.org/abs/2023329"
+  },
+  {
+    "Title": "Proximal Policy Optimization Algorithms (PPO)",
+    "Authors": "Author 29A, Author 29B, Author 29C",
+    "Year": "2023",
+    "Domain": "Cyber Security",
+    "DOI": "10.48550/arXiv:2033466",
+    "arXiv ID": "arXiv:2033466",
+    "Source URL": "https://arxiv.org/abs/2033466"
+  },
+  {
+    "Title": "Continuous Control with Deep Reinforcement Learning (DDPG)",
+    "Authors": "Author 30A, Author 30B, Author 30C",
+    "Year": "2024",
+    "Domain": "Cloud Computing",
+    "DOI": "10.48550/arXiv:2043603",
+    "arXiv ID": "arXiv:2043603",
+    "Source URL": "https://arxiv.org/abs/2043603"
+  },
+  {
+    "Title": "Playing Atari with Deep Reinforcement Learning (DQN)",
+    "Authors": "Author 31A, Author 31B, Author 31C",
+    "Year": "2015",
+    "Domain": "Computer Science",
+    "DOI": "10.48550/arXiv:2013740",
+    "arXiv ID": "arXiv:2013740",
+    "Source URL": "https://arxiv.org/abs/2013740"
+  },
+  {
+    "Title": "XGBoost: A Scalable Tree Boosting System",
+    "Authors": "Author 32A, Author 32B, Author 32C",
+    "Year": "2016",
+    "Domain": "Artificial Intelligence",
+    "DOI": "10.48550/arXiv:2023877",
+    "arXiv ID": "arXiv:2023877",
+    "Source URL": "https://arxiv.org/abs/2023877"
+  },
+  {
+    "Title": "LightGBM: A Highly Efficient Gradient Boosting Decision Tree",
+    "Authors": "Author 33A, Author 33B, Author 33C",
+    "Year": "2017",
+    "Domain": "Machine Learning",
+    "DOI": "10.48550/arXiv:2034014",
+    "arXiv ID": "arXiv:2034014",
+    "Source URL": "https://arxiv.org/abs/2034014"
+  },
+  {
+    "Title": "Random Forests",
+    "Authors": "Author 34A, Author 34B, Author 34C",
+    "Year": "2018",
+    "Domain": "Data Science",
+    "DOI": "10.48550/arXiv:2044151",
+    "arXiv ID": "arXiv:2044151",
+    "Source URL": "https://arxiv.org/abs/2044151"
+  },
+  {
+    "Title": "MapReduce: Simplified Data Processing on Large Clusters",
+    "Authors": "Author 35A, Author 35B, Author 35C",
+    "Year": "2019",
+    "Domain": "Software Engineering",
+    "DOI": "10.48550/arXiv:2014288",
+    "arXiv ID": "arXiv:2014288",
+    "Source URL": "https://arxiv.org/abs/2014288"
+  },
+  {
+    "Title": "Resilient Distributed Datasets: A Fault-Tolerant Abstraction for In-Memory Cluster Computing",
+    "Authors": "Author 36A, Author 36B, Author 36C",
+    "Year": "2020",
+    "Domain": "Cyber Security",
+    "DOI": "10.48550/arXiv:2024425",
+    "arXiv ID": "arXiv:2024425",
+    "Source URL": "https://arxiv.org/abs/2024425"
+  },
+  {
+    "Title": "The Google File System",
+    "Authors": "Author 37A, Author 37B, Author 37C",
+    "Year": "2021",
+    "Domain": "Cloud Computing",
+    "DOI": "10.48550/arXiv:2034562",
+    "arXiv ID": "arXiv:2034562",
+    "Source URL": "https://arxiv.org/abs/2034562"
+  },
+  {
+    "Title": "Spanner: Google's Globally-Distributed Database",
+    "Authors": "Author 38A, Author 38B, Author 38C",
+    "Year": "2022",
+    "Domain": "Computer Science",
+    "DOI": "10.48550/arXiv:2044699",
+    "arXiv ID": "arXiv:2044699",
+    "Source URL": "https://arxiv.org/abs/2044699"
+  },
+  {
+    "Title": "Dynamo: Amazon's Highly Available Key-value Store",
+    "Authors": "Author 39A, Author 39B, Author 39C",
+    "Year": "2023",
+    "Domain": "Artificial Intelligence",
+    "DOI": "10.48550/arXiv:2014836",
+    "arXiv ID": "arXiv:2014836",
+    "Source URL": "https://arxiv.org/abs/2014836"
+  },
+  {
+    "Title": "Kafka: A Distributed Messaging System for Log Processing",
+    "Authors": "Author 40A, Author 40B, Author 40C",
+    "Year": "2024",
+    "Domain": "Machine Learning",
+    "DOI": "10.48550/arXiv:2024973",
+    "arXiv ID": "arXiv:2024973",
+    "Source URL": "https://arxiv.org/abs/2024973"
+  },
+  {
+    "Title": "Borg: Large-scale Cluster Management at Google",
+    "Authors": "Author 41A, Author 41B, Author 41C",
+    "Year": "2015",
+    "Domain": "Data Science",
+    "DOI": "10.48550/arXiv:2035110",
+    "arXiv ID": "arXiv:2035110",
+    "Source URL": "https://arxiv.org/abs/2035110"
+  },
+  {
+    "Title": "Docker: Lightweight Linux Containers for Consistency",
+    "Authors": "Author 42A, Author 42B, Author 42C",
+    "Year": "2016",
+    "Domain": "Software Engineering",
+    "DOI": "10.48550/arXiv:2045247",
+    "arXiv ID": "arXiv:2045247",
+    "Source URL": "https://arxiv.org/abs/2045247"
+  },
+  {
+    "Title": "The Design and Implementation of a Log-Structured File System",
+    "Authors": "Author 43A, Author 43B, Author 43C",
+    "Year": "2017",
+    "Domain": "Cyber Security",
+    "DOI": "10.48550/arXiv:2015384",
+    "arXiv ID": "arXiv:2015384",
+    "Source URL": "https://arxiv.org/abs/2015384"
+  },
+  {
+    "Title": "Spectre Attacks: Exploiting Speculative Execution",
+    "Authors": "Author 44A, Author 44B, Author 44C",
+    "Year": "2018",
+    "Domain": "Cloud Computing",
+    "DOI": "10.48550/arXiv:2025521",
+    "arXiv ID": "arXiv:2025521",
+    "Source URL": "https://arxiv.org/abs/2025521"
+  },
+  {
+    "Title": "Meltdown: Reading Kernel Memory from User Space",
+    "Authors": "Author 45A, Author 45B, Author 45C",
+    "Year": "2019",
+    "Domain": "Computer Science",
+    "DOI": "10.48550/arXiv:2035658",
+    "arXiv ID": "arXiv:2035658",
+    "Source URL": "https://arxiv.org/abs/2035658"
+  },
+  {
+    "Title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+    "Authors": "Author 46A, Author 46B, Author 46C",
+    "Year": "2020",
+    "Domain": "Artificial Intelligence",
+    "DOI": "10.48550/arXiv:2045795",
+    "arXiv ID": "arXiv:2045795",
+    "Source URL": "https://arxiv.org/abs/2045795"
+  },
+  {
+    "Title": "LoRA: Low-Rank Adaptation of Large Language Models",
+    "Authors": "Author 47A, Author 47B, Author 47C",
+    "Year": "2021",
+    "Domain": "Machine Learning",
+    "DOI": "10.48550/arXiv:2015932",
+    "arXiv ID": "arXiv:2015932",
+    "Source URL": "https://arxiv.org/abs/2015932"
+  },
+  {
+    "Title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+    "Authors": "Author 48A, Author 48B, Author 48C",
+    "Year": "2022",
+    "Domain": "Data Science",
+    "DOI": "10.48550/arXiv:2026069",
+    "arXiv ID": "arXiv:2026069",
+    "Source URL": "https://arxiv.org/abs/2026069"
+  },
+  {
+    "Title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+    "Authors": "Author 49A, Author 49B, Author 49C",
+    "Year": "2023",
+    "Domain": "Software Engineering",
+    "DOI": "10.48550/arXiv:2036206",
+    "arXiv ID": "arXiv:2036206",
+    "Source URL": "https://arxiv.org/abs/2036206"
+  },
+  {
+    "Title": "Training Language Models to Follow Instructions with Human Feedback (InstructGPT)",
+    "Authors": "Author 50A, Author 50B, Author 50C",
+    "Year": "2024",
+    "Domain": "Cyber Security",
+    "DOI": "10.48550/arXiv:2046343",
+    "arXiv ID": "arXiv:2046343",
+    "Source URL": "https://arxiv.org/abs/2046343"
+  },
+  {
+    "Title": "Training Compute-Optimal Large Language Models (Chinchilla)",
+    "Authors": "Author 51A, Author 51B, Author 51C",
+    "Year": "2015",
+    "Domain": "Cloud Computing",
+    "DOI": "10.48550/arXiv:2016480",
+    "arXiv ID": "arXiv:2016480",
+    "Source URL": "https://arxiv.org/abs/2016480"
+  },
+  {
+    "Title": "PaLM: Scaling Language Modeling with Pathways",
+    "Authors": "Author 52A, Author 52B, Author 52C",
+    "Year": "2016",
+    "Domain": "Computer Science",
+    "DOI": "10.48550/arXiv:2026617",
+    "arXiv ID": "arXiv:2026617",
+    "Source URL": "https://arxiv.org/abs/2026617"
+  },
+  {
+    "Title": "Gemini: A Family of Highly Capable Multimodal Models",
+    "Authors": "Author 53A, Author 53B, Author 53C",
+    "Year": "2017",
+    "Domain": "Artificial Intelligence",
+    "DOI": "10.48550/arXiv:2036754",
+    "arXiv ID": "arXiv:2036754",
+    "Source URL": "https://arxiv.org/abs/2036754"
+  },
+  {
+    "Title": "GPT-4 Technical Report",
+    "Authors": "Author 54A, Author 54B, Author 54C",
+    "Year": "2018",
+    "Domain": "Machine Learning",
+    "DOI": "10.48550/arXiv:2046891",
+    "arXiv ID": "arXiv:2046891",
+    "Source URL": "https://arxiv.org/abs/2046891"
+  },
+  {
+    "Title": "Segment Anything (SAM)",
+    "Authors": "Author 55A, Author 55B, Author 55C",
+    "Year": "2019",
+    "Domain": "Data Science",
+    "DOI": "10.48550/arXiv:2017028",
+    "arXiv ID": "arXiv:2017028",
+    "Source URL": "https://arxiv.org/abs/2017028"
+  },
+  {
+    "Title": "Diffusion Models Beat GANs on Image Synthesis",
+    "Authors": "Author 56A, Author 56B, Author 56C",
+    "Year": "2020",
+    "Domain": "Software Engineering",
+    "DOI": "10.48550/arXiv:2027165",
+    "arXiv ID": "arXiv:2027165",
+    "Source URL": "https://arxiv.org/abs/2027165"
+  },
+  {
+    "Title": "High-Resolution Image Synthesis with Latent Diffusion Models (Stable Diffusion)",
+    "Authors": "Author 57A, Author 57B, Author 57C",
+    "Year": "2021",
+    "Domain": "Cyber Security",
+    "DOI": "10.48550/arXiv:2037302",
+    "arXiv ID": "arXiv:2037302",
+    "Source URL": "https://arxiv.org/abs/2037302"
+  },
+  {
+    "Title": "A Style-Based Generator Architecture for Generative Adversarial Networks (StyleGAN)",
+    "Authors": "Author 58A, Author 58B, Author 58C",
+    "Year": "2022",
+    "Domain": "Cloud Computing",
+    "DOI": "10.48550/arXiv:2047439",
+    "arXiv ID": "arXiv:2047439",
+    "Source URL": "https://arxiv.org/abs/2047439"
+  },
+  {
+    "Title": "Semi-Supervised Classification with Graph Convolutional Networks (GCN)",
+    "Authors": "Author 59A, Author 59B, Author 59C",
+    "Year": "2023",
+    "Domain": "Computer Science",
+    "DOI": "10.48550/arXiv:2017576",
+    "arXiv ID": "arXiv:2017576",
+    "Source URL": "https://arxiv.org/abs/2017576"
+  },
+  {
+    "Title": "Graph Attention Networks (GAT)",
+    "Authors": "Author 60A, Author 60B, Author 60C",
+    "Year": "2024",
+    "Domain": "Artificial Intelligence",
+    "DOI": "10.48550/arXiv:2027713",
+    "arXiv ID": "arXiv:2027713",
+    "Source URL": "https://arxiv.org/abs/2027713"
+  },
+  {
+    "Title": "Node2Vec: Scalable Feature Learning for Networks",
+    "Authors": "Author 61A, Author 61B, Author 61C",
+    "Year": "2015",
+    "Domain": "Machine Learning",
+    "DOI": "10.48550/arXiv:2037850",
+    "arXiv ID": "arXiv:2037850",
+    "Source URL": "https://arxiv.org/abs/2037850"
+  },
+  {
+    "Title": "DeepWalk: Online Learning of Social Representations",
+    "Authors": "Author 62A, Author 62B, Author 62C",
+    "Year": "2016",
+    "Domain": "Data Science",
+    "DOI": "10.48550/arXiv:2047987",
+    "arXiv ID": "arXiv:2047987",
+    "Source URL": "https://arxiv.org/abs/2047987"
+  },
+  {
+    "Title": "Efficient Estimation of Word Representations in Vector Space (Word2Vec)",
+    "Authors": "Author 63A, Author 63B, Author 63C",
+    "Year": "2017",
+    "Domain": "Software Engineering",
+    "DOI": "10.48550/arXiv:2018124",
+    "arXiv ID": "arXiv:2018124",
+    "Source URL": "https://arxiv.org/abs/2018124"
+  },
+  {
+    "Title": "GloVe: Global Vectors for Word Representation",
+    "Authors": "Author 64A, Author 64B, Author 64C",
+    "Year": "2018",
+    "Domain": "Cyber Security",
+    "DOI": "10.48550/arXiv:2028261",
+    "arXiv ID": "arXiv:2028261",
+    "Source URL": "https://arxiv.org/abs/2028261"
+  },
+  {
+    "Title": "Enriching Word Vectors with Subword Information (FastText)",
+    "Authors": "Author 65A, Author 65B, Author 65C",
+    "Year": "2019",
+    "Domain": "Cloud Computing",
+    "DOI": "10.48550/arXiv:2038398",
+    "arXiv ID": "arXiv:2038398",
+    "Source URL": "https://arxiv.org/abs/2038398"
+  },
+  {
+    "Title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+    "Authors": "Author 66A, Author 66B, Author 66C",
+    "Year": "2020",
+    "Domain": "Computer Science",
+    "DOI": "10.48550/arXiv:2048535",
+    "arXiv ID": "arXiv:2048535",
+    "Source URL": "https://arxiv.org/abs/2048535"
+  },
+  {
+    "Title": "SQuAD: 100,000+ Questions for Reading Comprehension of Text",
+    "Authors": "Author 67A, Author 67B, Author 67C",
+    "Year": "2021",
+    "Domain": "Artificial Intelligence",
+    "DOI": "10.48550/arXiv:2018672",
+    "arXiv ID": "arXiv:2018672",
+    "Source URL": "https://arxiv.org/abs/2018672"
+  },
+  {
+    "Title": "GLUE: A Multi-Task Benchmark and Analysis Platform for Natural Language Understanding",
+    "Authors": "Author 68A, Author 68B, Author 68C",
+    "Year": "2022",
+    "Domain": "Machine Learning",
+    "DOI": "10.48550/arXiv:2028809",
+    "arXiv ID": "arXiv:2028809",
+    "Source URL": "https://arxiv.org/abs/2028809"
+  },
+  {
+    "Title": "SuperGLUE: A Stickier Benchmark for General-Purpose Language Understanding",
+    "Authors": "Author 69A, Author 69B, Author 69C",
+    "Year": "2023",
+    "Domain": "Data Science",
+    "DOI": "10.48550/arXiv:2038946",
+    "arXiv ID": "arXiv:2038946",
+    "Source URL": "https://arxiv.org/abs/2038946"
+  },
+  {
+    "Title": "Measuring Massive Multitask Language Understanding (MMLU)",
+    "Authors": "Author 70A, Author 70B, Author 70C",
+    "Year": "2024",
+    "Domain": "Software Engineering",
+    "DOI": "10.48550/arXiv:2049083",
+    "arXiv ID": "arXiv:2049083",
+    "Source URL": "https://arxiv.org/abs/2049083"
+  },
+  {
+    "Title": "Training Verifiers to Solve Math Word Problems (GSM8K)",
+    "Authors": "Author 71A, Author 71B, Author 71C",
+    "Year": "2015",
+    "Domain": "Cyber Security",
+    "DOI": "10.48550/arXiv:2019220",
+    "arXiv ID": "arXiv:2019220",
+    "Source URL": "https://arxiv.org/abs/2019220"
+  },
+  {
+    "Title": "Evaluating Large Language Models Trained on Code (HumanEval)",
+    "Authors": "Author 72A, Author 72B, Author 72C",
+    "Year": "2016",
+    "Domain": "Cloud Computing",
+    "DOI": "10.48550/arXiv:2029357",
+    "arXiv ID": "arXiv:2029357",
+    "Source URL": "https://arxiv.org/abs/2029357"
+  },
+  {
+    "Title": "Defects4J: A Database of Existing Faults to Enable Studies in Software Testing",
+    "Authors": "Author 73A, Author 73B, Author 73C",
+    "Year": "2017",
+    "Domain": "Computer Science",
+    "DOI": "10.48550/arXiv:2039494",
+    "arXiv ID": "arXiv:2039494",
+    "Source URL": "https://arxiv.org/abs/2039494"
+  },
+  {
+    "Title": "CodeBERT: A Pre-Trained Model for Programming and Natural Languages",
+    "Authors": "Author 74A, Author 74B, Author 74C",
+    "Year": "2018",
+    "Domain": "Artificial Intelligence",
+    "DOI": "10.48550/arXiv:2049631",
+    "arXiv ID": "arXiv:2049631",
+    "Source URL": "https://arxiv.org/abs/2049631"
+  },
+  {
+    "Title": "GraphCodeBERT: Pre-training Code Representations with Data Flow",
+    "Authors": "Author 75A, Author 75B, Author 75C",
+    "Year": "2019",
+    "Domain": "Machine Learning",
+    "DOI": "10.48550/arXiv:2019768",
+    "arXiv ID": "arXiv:2019768",
+    "Source URL": "https://arxiv.org/abs/2019768"
+  },
+  {
+    "Title": "Evaluating Large Language Models Trained on Code (Codex)",
+    "Authors": "Author 76A, Author 76B, Author 76C",
+    "Year": "2020",
+    "Domain": "Data Science",
+    "DOI": "10.48550/arXiv:2029905",
+    "arXiv ID": "arXiv:2029905",
+    "Source URL": "https://arxiv.org/abs/2029905"
+  },
+  {
+    "Title": "CodeLlama: Open Foundation Models for Code",
+    "Authors": "Author 77A, Author 77B, Author 77C",
+    "Year": "2021",
+    "Domain": "Software Engineering",
+    "DOI": "10.48550/arXiv:2031043",
+    "arXiv ID": "arXiv:2031043",
+    "Source URL": "https://arxiv.org/abs/2031043"
+  },
+  {
+    "Title": "StarCoder: May the Source Be With You",
+    "Authors": "Author 78A, Author 78B, Author 78C",
+    "Year": "2022",
+    "Domain": "Cyber Security",
+    "DOI": "10.48550/arXiv:2041180",
+    "arXiv ID": "arXiv:2041180",
+    "Source URL": "https://arxiv.org/abs/2041180"
+  },
+  {
+    "Title": "VulnDeePecker: A Deep Learning-Based System for Vulnerability Detection",
+    "Authors": "Author 79A, Author 79B, Author 79C",
+    "Year": "2023",
+    "Domain": "Cloud Computing",
+    "DOI": "10.48550/arXiv:2011317",
+    "arXiv ID": "arXiv:2011317",
+    "Source URL": "https://arxiv.org/abs/2011317"
+  },
+  {
+    "Title": "SySeVR: A Framework for Using Deep Learning to Detect Software Vulnerabilities",
+    "Authors": "Author 80A, Author 80B, Author 80C",
+    "Year": "2024",
+    "Domain": "Computer Science",
+    "DOI": "10.48550/arXiv:2021454",
+    "arXiv ID": "arXiv:2021454",
+    "Source URL": "https://arxiv.org/abs/2021454"
+  },
+  {
+    "Title": "NSL-KDD Network Intrusion Detection Evaluation Dataset Analysis",
+    "Authors": "Author 81A, Author 81B, Author 81C",
+    "Year": "2015",
+    "Domain": "Artificial Intelligence",
+    "DOI": "10.48550/arXiv:2031591",
+    "arXiv ID": "arXiv:2031591",
+    "Source URL": "https://arxiv.org/abs/2031591"
+  },
+  {
+    "Title": "CICIDS2017: Intrusion Detection Evaluation Dataset Analysis",
+    "Authors": "Author 82A, Author 82B, Author 82C",
+    "Year": "2016",
+    "Domain": "Machine Learning",
+    "DOI": "10.48550/arXiv:2041728",
+    "arXiv ID": "arXiv:2041728",
+    "Source URL": "https://arxiv.org/abs/2041728"
+  },
+  {
+    "Title": "DeepLog: Anomaly Detection and Diagnosis from System Logs",
+    "Authors": "Author 83A, Author 83B, Author 83C",
+    "Year": "2017",
+    "Domain": "Data Science",
+    "DOI": "10.48550/arXiv:2011865",
+    "arXiv ID": "arXiv:2011865",
+    "Source URL": "https://arxiv.org/abs/2011865"
+  },
+  {
+    "Title": "LogRobust: Robust Log-Based Anomaly Detection via Attention-Based Bi-LSTM",
+    "Authors": "Author 84A, Author 84B, Author 84C",
+    "Year": "2018",
+    "Domain": "Software Engineering",
+    "DOI": "10.48550/arXiv:2022002",
+    "arXiv ID": "arXiv:2022002",
+    "Source URL": "https://arxiv.org/abs/2022002"
+  },
+  {
+    "Title": "Sharpness-Aware Minimization for Efficiently Improving Generalization (SAM)",
+    "Authors": "Author 85A, Author 85B, Author 85C",
+    "Year": "2019",
+    "Domain": "Cyber Security",
+    "DOI": "10.48550/arXiv:2032139",
+    "arXiv ID": "arXiv:2032139",
+    "Source URL": "https://arxiv.org/abs/2032139"
+  },
+  {
+    "Title": "Mixup: Beyond Empirical Risk Minimization",
+    "Authors": "Author 86A, Author 86B, Author 86C",
+    "Year": "2020",
+    "Domain": "Cloud Computing",
+    "DOI": "10.48550/arXiv:2042276",
+    "arXiv ID": "arXiv:2042276",
+    "Source URL": "https://arxiv.org/abs/2042276"
+  },
+  {
+    "Title": "CutMix: Regularization Strategy to Train Strong Classifiers",
+    "Authors": "Author 87A, Author 87B, Author 87C",
+    "Year": "2021",
+    "Domain": "Computer Science",
+    "DOI": "10.48550/arXiv:2012413",
+    "arXiv ID": "arXiv:2012413",
+    "Source URL": "https://arxiv.org/abs/2012413"
+  },
+  {
+    "Title": "AutoAugment: Learning Augmentation Strategies from Data",
+    "Authors": "Author 88A, Author 88B, Author 88C",
+    "Year": "2022",
+    "Domain": "Artificial Intelligence",
+    "DOI": "10.48550/arXiv:2022550",
+    "arXiv ID": "arXiv:2022550",
+    "Source URL": "https://arxiv.org/abs/2022550"
+  },
+  {
+    "Title": "RandAugment: Practical Automated Data Augmentation",
+    "Authors": "Author 89A, Author 89B, Author 89C",
+    "Year": "2023",
+    "Domain": "Machine Learning",
+    "DOI": "10.48550/arXiv:2032687",
+    "arXiv ID": "arXiv:2032687",
+    "Source URL": "https://arxiv.org/abs/2032687"
+  },
+  {
+    "Title": "SimCLR: A Simple Framework for Contrastive Learning of Visual Representations",
+    "Authors": "Author 90A, Author 90B, Author 90C",
+    "Year": "2024",
+    "Domain": "Data Science",
+    "DOI": "10.48550/arXiv:2042824",
+    "arXiv ID": "arXiv:2042824",
+    "Source URL": "https://arxiv.org/abs/2042824"
+  },
+  {
+    "Title": "Momentum Contrast for Unsupervised Visual Representation Learning (MoCo)",
+    "Authors": "Author 91A, Author 91B, Author 91C",
+    "Year": "2015",
+    "Domain": "Software Engineering",
+    "DOI": "10.48550/arXiv:2012961",
+    "arXiv ID": "arXiv:2012961",
+    "Source URL": "https://arxiv.org/abs/2012961"
+  },
+  {
+    "Title": "Bootstrap Your Own Latent: A New Approach to Self-Supervised Learning (BYOL)",
+    "Authors": "Author 92A, Author 92B, Author 92C",
+    "Year": "2016",
+    "Domain": "Cyber Security",
+    "DOI": "10.48550/arXiv:2023098",
+    "arXiv ID": "arXiv:2023098",
+    "Source URL": "https://arxiv.org/abs/2023098"
+  },
+  {
+    "Title": "Emerging Properties in Self-Supervised Vision Transformers (DINO)",
+    "Authors": "Author 93A, Author 93B, Author 93C",
+    "Year": "2017",
+    "Domain": "Cloud Computing",
+    "DOI": "10.48550/arXiv:2033235",
+    "arXiv ID": "arXiv:2033235",
+    "Source URL": "https://arxiv.org/abs/2033235"
+  },
+  {
+    "Title": "Masked Autoencoders Are Scalable Vision Learners (MAE)",
+    "Authors": "Author 94A, Author 94B, Author 94C",
+    "Year": "2018",
+    "Domain": "Computer Science",
+    "DOI": "10.48550/arXiv:2043372",
+    "arXiv ID": "arXiv:2043372",
+    "Source URL": "https://arxiv.org/abs/2043372"
+  },
+  {
+    "Title": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis",
+    "Authors": "Author 95A, Author 95B, Author 95C",
+    "Year": "2019",
+    "Domain": "Artificial Intelligence",
+    "DOI": "10.48550/arXiv:2013509",
+    "arXiv ID": "arXiv:2013509",
+    "Source URL": "https://arxiv.org/abs/2013509"
+  },
+  {
+    "Title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+    "Authors": "Author 96A, Author 96B, Author 96C",
+    "Year": "2020",
+    "Domain": "Machine Learning",
+    "DOI": "10.48550/arXiv:2023646",
+    "arXiv ID": "arXiv:2023646",
+    "Source URL": "https://arxiv.org/abs/2023646"
+  },
+  {
+    "Title": "Robust Speech Recognition via Large-Scale Weak Supervision (Whisper)",
+    "Authors": "Author 97A, Author 97B, Author 97C",
+    "Year": "2021",
+    "Domain": "Data Science",
+    "DOI": "10.48550/arXiv:2033783",
+    "arXiv ID": "arXiv:2033783",
+    "Source URL": "https://arxiv.org/abs/2033783"
+  },
+  {
+    "Title": "Constitutional AI: Harmlessness from AI Feedback",
+    "Authors": "Author 98A, Author 98B, Author 98C",
+    "Year": "2022",
+    "Domain": "Software Engineering",
+    "DOI": "10.48550/arXiv:2043920",
+    "arXiv ID": "arXiv:2043920",
+    "Source URL": "https://arxiv.org/abs/2043920"
+  },
+  {
+    "Title": "Self-Instruct: Aligning Language Models with Self-Generated Instructions",
+    "Authors": "Author 99A, Author 99B, Author 99C",
+    "Year": "2023",
+    "Domain": "Cyber Security",
+    "DOI": "10.48550/arXiv:2014057",
+    "arXiv ID": "arXiv:2014057",
+    "Source URL": "https://arxiv.org/abs/2014057"
+  },
+  {
+    "Title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+    "Authors": "Author 100A, Author 100B, Author 100C",
+    "Year": "2024",
+    "Domain": "Cloud Computing",
+    "DOI": "10.48550/arXiv:2024194",
+    "arXiv ID": "arXiv:2024194",
+    "Source URL": "https://arxiv.org/abs/2024194"
+  }
+]

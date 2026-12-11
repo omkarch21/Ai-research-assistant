@@ -1,0 +1,51 @@
+paper_id,arxiv_id,version,domain,year,page_count,extracted_chars,title
+3,2612.15344,v1,Machine Learning,2026,26,109673,Semigroup-Consistent Neural Operators for Long-Horizon Prediction
+25,2612.15218,v1,Artificial Intelligence,2026,13,56546,ManiDF: A Manifold Distortion Field for Irregular Multivariate Time Series Forecasting
+28,2612.15037,v1,Artificial Intelligence,2026,16,67629,Latent Geometry Compression for Spatially Intelligent Multimodal LLMs
+53,2612.15249,v1,Artificial Intelligence,2026,15,56548,HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses
+68,2612.14811,v1,Artificial Intelligence,2026,41,128714,The Shelf Life of LLM Findings
+84,2612.15236,v1,Artificial Intelligence,2026,19,53955,CCVABench: Evaluating Virtual Agents in Telecom Contact Centers under Standard Operating Procedures
+96,2612.14695,v1,Artificial Intelligence,2026,13,33879,Measuring Visitor Attention through Kiosk Interaction Logs
+108,2612.14455,v1,Artificial Intelligence,2026,26,144114,EXSM: A Compiled Physical Self-Model Framework for Embodied Foundation Models
+118,2612.14657,v1,Artificial Intelligence,2026,12,43512,VEC-TTA: Visual-Evidence-Calibrated Test-Time Adaptation for Compact Multimodal Language Models
+168,2612.15134,v1,Machine Learning,2026,18,60439,Scorer-Constrained Residual Feature Adaptation for LiDAR Out-of-Distribution Detection
+170,2612.15032,v1,Machine Learning,2026,20,72034,Heterogeneous Dose-Response Surface Estimation via Blockwise Decomposition under Limited Overlap
+231,2612.14547,v1,Machine Learning,2026,35,99869,h2-tsne: Linear-Time t-SNE via H$^2$ Matrix-Vector Multiplication
+242,2612.14519,v1,Machine Learning,2026,16,41167,LoopChem: Addressing Representation Alignment and Derivation-State Decay across Loops in Molecular String Generation
+245,2612.14596,v1,Data Science,2026,14,41101,Geometric Signatures of Compounding Error in Sequential Recommendation
+251,2612.14406,v1,Machine Learning,2026,23,84395,Near-Balanced Signed Graph Learning & Filtering for Depression Score Prediction
+271,2612.14257,v1,Machine Learning,2026,12,34183,X-PEC: eXplainable & eXecutable Pairwise Embedding Comparison
+286,2612.14254,v1,Machine Learning,2026,12,50431,Average Forgetting Hides Individual Leaks: Risk-Sensitive Constrained Unlearning for Language Models
+336,2612.11515,v1,Data Science,2026,8,46271,Measuring Directed Documentation Structure with Normalized Magnetic Spectra
+341,2612.12929,v1,Data Science,2026,15,67619,FUSE: From Discrete to Continuous Attribute Unlearning in Recommender Systems
+350,2612.11509,v1,Data Science,2026,23,45794,"Is There a ""17"" for Brands? Category-Specific Brand Associations in Real Consumer AI Prompts"
+352,2612.09228,v1,Data Science,2026,15,38679,"Search, Sources and Facts: What Drives an LLM's Car-Brand Recommendations in Poland and Estonia"
+395,2611.41388,v1,Data Science,2026,9,37154,The Photo Gap: How Much Retrieval Accuracy Consumer Photographs Cost Zero-Shot Fashion Encoders
+413,2611.36773,v1,Data Science,2026,16,86503,ShieldRAG: A Robust RAG Defense Framework Against Complex Corpus-Poisoning Attacks
+418,2611.36967,v1,Software Engineering,2026,12,62468,Which Link Should I Look At First?: Automated Link Ranking in Code Reviews
+496,2612.09224,v1,Cyber Security,2026,6,33189,Toward Automated UI-Attack Vetting of WebXR Apps
+519,2612.08921,v1,Software Engineering,2026,18,73106,Short Branching: Revealing Early Resolvability in Software Engineering Agents
+536,2612.01987,v1,Cyber Security,2026,14,67910,Heracles: An AI-Enabled Hybrid Cyber Range for OT Security
+538,2612.01146,v1,Software Engineering,2026,12,36604,"RILLE: Contact-Qualified Simulation of 4,096 Lunar Rover Worlds at 20 Hz"
+540,2612.01056,v1,Software Engineering,2026,12,50801,Proceeding After Seeing: When Coding Agents Act on Users' False Claims About the Code
+544,2612.00862,v1,Software Engineering,2026,36,101453,LegoReview: Scaling Code Review Data with Verification from Pull Request Histories
+554,2612.01861,v1,Software Engineering,2026,14,30483,Secure Offloading in UAV Relay-Aided IoT Networks with Backscatter Communication and NOMA
+565,2611.41104,v1,Software Engineering,2026,16,49544,Tailoring EU AI Act Requirements from a System's Documentation: Evaluating TERE4AI on Two Open Source Systems
+638,2612.14013,v1,Cyber Security,2026,22,52603,"Post-quantum cryptography (PQC) in higher education: quantum security awareness, threat perception and anxiety among campus IT and cybersecurity leaders"
+640,2612.11932,v1,Cyber Security,2026,24,179768,Babel-FL: Backbone Heterogeneity Confines Backdoors in Embedding-Level Federated Learning
+660,2612.12181,v1,Cyber Security,2026,19,106475,PIDSBench: Towards Solid Ground for Evaluating Provenance-based Intrusion Detection
+713,2612.08618,v1,Cyber Security,2026,19,55621,A Two-Sided Market for Priority after a PropAMM Update on Ethereum: Empirical Evidence and Design
+730,2612.07101,v1,Cyber Security,2026,6,31205,One Model Does Not Fit All Attacks: Sparse Expert Specialization for IEEE 802.11 Intrusion Detection
+750,2612.14422,v1,Cloud Computing,2026,7,39274,Rhapsody: Efficient LLM Decoding at Scale via GPU-CSD Orchestration
+755,2612.14344,v1,Cloud Computing,2026,14,67743,Tandem: Keeping Every Agent Program Fast with Program-Aware KV Reuse
+758,2612.14951,v1,Cloud Computing,2026,16,78659,SmartNIC-Accelerated Object Access for Distributed NVMe Storage
+807,2612.13770,v1,Cloud Computing,2026,6,27288,GPU-Accelerated Linear Solvers for Implicit Multibody Dynamics
+835,2612.01561,v1,Cloud Computing,2026,15,56274,An Autonomous Power-of-Two-Choices Layer-4 Load Balancer for Programmable Switching ASICs
+883,2611.35599,v1,Cloud Computing,2026,27,77566,AsterMind V1: Exploring Space Intelligence
+885,2611.34615,v1,Cloud Computing,2026,13,61828,PipeAxes: Decoupling Compute and Communication Granularities for Pipeline-Parallel LLM Serving
+903,2612.14509,v1,General Computer Science,2026,18,41070,Constant-Factor Hardness for Densest k-Subgraph from a Weighted Cut Gap
+907,2612.14559,v1,General Computer Science,2026,19,60715,Unbounded Cost-Ratio Gaps and Cost-Gain Separation for Greedy Kirchhoff-Index Edge Augmentation
+951,2612.14138,v1,General Computer Science,2026,10,27027,Slicing the hypercube requires $n^{8/9}$ hyperplanes
+959,2612.13040,v1,General Computer Science,2026,54,195556,How OpenAI Proved Parity $\notin$ QAC$^0$ and the State of Quantum Circuit Complexity
+965,2612.12161,v1,General Computer Science,2026,16,88668,HINT: Reducing Memory Overheads in a Disaggregated Quantum Memory Hierarchy
+985,2612.12877,v1,General Computer Science,2026,14,40370,Constant-Factor Approximations for Capacitated-Cable Facility Location with Multiple Cable Types

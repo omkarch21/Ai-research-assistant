@@ -1,0 +1,6 @@
+# Publication Limitations and Missing Experiments
+
+1. **Deterministic Evaluation vs. Live LLM Scale (`Requires Additional Experiments`):** The 30-paper (`420`-question) `E1`–`E9` ablation used deterministic `EvidenceConstrainedGenerator` and baseline generators (`phase11_validation.py`). Executing all `9` configurations live via Gemini across `30` papers (`3,780` LLM calls) was not performed due to Gemini free-tier `429`/`503` rate limits.
+2. **Unseen Verifier Recall (`91.67%` vs. `95%` Target):** `ClaimVerifier` relies on stemmed lexical overlap, numeric/entity checks, and polarity cues; it misses `"instead of"` substitutions (`3` cases) and subject–object comparative inversions (`2` cases) on the 120-claim unseen test set.
+3. **Token-Level vs. Claim-Level Divergence:** In the live Gemini 7-way run, token-level vocabulary novelty (`AutomatedScoringEngine`) is `10.64%` due to legitimate abstractive paraphrasing, whereas claim-level delivered hallucination is `0.0%`.
+4. **Human Inter-Annotator Agreement (`Requires Additional Experiments`):** While a blinded human evaluation template and Cohen's kappa endpoint exist in `publication_suite.py`, a multi-annotator domain-expert study (`2` independent reviewers) has not yet been completed.

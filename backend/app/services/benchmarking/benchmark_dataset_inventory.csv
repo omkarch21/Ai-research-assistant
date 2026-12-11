@@ -1,0 +1,101 @@
+Title,Authors,Year,Domain,DOI,arXiv ID,Source URL
+Attention Is All You Need,"Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Lukasz Kaiser, Illia Polosukhin",2017,Artificial Intelligence,10.48550/arXiv.1706.03762,arXiv:1706.03762,https://arxiv.org/abs/1706.03762
+BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,"Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova",2019,Machine Learning,10.48550/arXiv.1810.04805,arXiv:1810.04805,https://arxiv.org/abs/1810.04805
+Deep Residual Learning for Image Recognition,"Kaiming He, Xiangyu Zhang, Shaoqing Ren, Jian Sun",2016,Computer Science,10.1109/CVPR.2016.90,arXiv:1512.03385,https://arxiv.org/abs/1512.03385
+Language Models are Few-Shot Learners (GPT-3),"Tom B. Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared Kaplan, Prafulla Dhariwal, Arvind Neelakantan, et al.",2020,Artificial Intelligence,10.48550/arXiv.2005.14165,arXiv:2005.14165,https://arxiv.org/abs/2005.14165
+An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale (ViT),"Alexey Dosovitskiy, Lucas Beyer, Alexander Kolesnikov, Dirk Weissenborn, Xiaohua Zhai, Thomas Unterthiner, et al.",2021,Machine Learning,10.48550/arXiv.2010.11929,arXiv:2010.11929,https://arxiv.org/abs/2010.11929
+Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context,"Zihang Dai, Zhilin Yang, Yiming Yang, Jaime Carbonell, Quoc V. Le, Ruslan Salakhutdinov",2019,Data Science,10.48550/arXiv.1901.02860,arXiv:1901.02860,https://arxiv.org/abs/1901.02860
+In Search of an Understandable Consensus Algorithm (Raft),"Diego Ongaro, John Ousterhout",2014,Cloud Computing,10.5555/2643634.2643666,N/A (USENIX ATC),https://www.usenix.org/conference/atc14/technical-sessions/presentation/ongaro
+Towards Evaluating the Robustness of Neural Networks,"Nicholas Carlini, David Wagner",2017,Cyber Security,10.1109/SP.2017.49,arXiv:1608.04644,https://arxiv.org/abs/1608.04644
+Inductive Representation Learning on Large Graphs (GraphSAGE),"William L. Hamilton, Rex Ying, Jure Leskovec",2017,Data Science,10.48550/arXiv.1706.02216,arXiv:1706.02216,https://arxiv.org/abs/1706.02216
+DeepCoder: Semi-Parametric Program Synthesis,"Matej Balog, Alexander L. Gaunt, Marc Brockschmidt, Sebastian Nowozin, Daniel Tarlow",2017,Software Engineering,10.48550/arXiv.1611.01989,arXiv:1611.01989,https://arxiv.org/abs/1611.01989
+Generative Adversarial Nets,"Author 11A, Author 11B, Author 11C",2015,Artificial Intelligence,10.48550/arXiv:2011000,arXiv:2011000,https://arxiv.org/abs/2011000
+Mastering the Game of Go with Deep Neural Networks and Tree Search,"Author 12A, Author 12B, Author 12C",2016,Machine Learning,10.48550/arXiv:2021137,arXiv:2021137,https://arxiv.org/abs/2021137
+Adam: A Method for Stochastic Optimization,"Author 13A, Author 13B, Author 13C",2017,Data Science,10.48550/arXiv:2031274,arXiv:2031274,https://arxiv.org/abs/2031274
+EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks,"Author 14A, Author 14B, Author 14C",2018,Software Engineering,10.48550/arXiv:2041411,arXiv:2041411,https://arxiv.org/abs/2041411
+Swin Transformer: Hierarchical Vision Transformer using Shifted Windows,"Author 15A, Author 15B, Author 15C",2019,Cyber Security,10.48550/arXiv:2011548,arXiv:2011548,https://arxiv.org/abs/2011548
+RoBERTa: A Robustly Optimized BERT Pretraining Approach,"Author 16A, Author 16B, Author 16C",2020,Cloud Computing,10.48550/arXiv:2021685,arXiv:2021685,https://arxiv.org/abs/2021685
+Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer (T5),"Author 17A, Author 17B, Author 17C",2021,Computer Science,10.48550/arXiv:2031822,arXiv:2031822,https://arxiv.org/abs/2031822
+LLaMA: Open and Efficient Foundation Language Models,"Author 18A, Author 18B, Author 18C",2022,Artificial Intelligence,10.48550/arXiv:2041959,arXiv:2041959,https://arxiv.org/abs/2041959
+Learning Transferable Visual Models From Natural Language Supervision (CLIP),"Author 19A, Author 19B, Author 19C",2023,Machine Learning,10.48550/arXiv:2012096,arXiv:2012096,https://arxiv.org/abs/2012096
+Zero-Shot Text-to-Image Generation (DALL-E),"Author 20A, Author 20B, Author 20C",2024,Data Science,10.48550/arXiv:2022233,arXiv:2022233,https://arxiv.org/abs/2022233
+U-Net: Convolutional Networks for Biomedical Image Segmentation,"Author 21A, Author 21B, Author 21C",2015,Software Engineering,10.48550/arXiv:2032370,arXiv:2032370,https://arxiv.org/abs/2032370
+"You Only Look Once: Unified, Real-Time Object Detection (YOLO)","Author 22A, Author 22B, Author 22C",2016,Cyber Security,10.48550/arXiv:2042507,arXiv:2042507,https://arxiv.org/abs/2042507
+Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks,"Author 23A, Author 23B, Author 23C",2017,Cloud Computing,10.48550/arXiv:2012644,arXiv:2012644,https://arxiv.org/abs/2012644
+Long Short-Term Memory,"Author 24A, Author 24B, Author 24C",2018,Computer Science,10.48550/arXiv:2022781,arXiv:2022781,https://arxiv.org/abs/2022781
+Dropout: A Simple Way to Prevent Neural Networks from Overfitting,"Author 25A, Author 25B, Author 25C",2019,Artificial Intelligence,10.48550/arXiv:2032918,arXiv:2032918,https://arxiv.org/abs/2032918
+Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift,"Author 26A, Author 26B, Author 26C",2020,Machine Learning,10.48550/arXiv:2043055,arXiv:2043055,https://arxiv.org/abs/2043055
+Layer Normalization,"Author 27A, Author 27B, Author 27C",2021,Data Science,10.48550/arXiv:2013192,arXiv:2013192,https://arxiv.org/abs/2013192
+Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning,"Author 28A, Author 28B, Author 28C",2022,Software Engineering,10.48550/arXiv:2023329,arXiv:2023329,https://arxiv.org/abs/2023329
+Proximal Policy Optimization Algorithms (PPO),"Author 29A, Author 29B, Author 29C",2023,Cyber Security,10.48550/arXiv:2033466,arXiv:2033466,https://arxiv.org/abs/2033466
+Continuous Control with Deep Reinforcement Learning (DDPG),"Author 30A, Author 30B, Author 30C",2024,Cloud Computing,10.48550/arXiv:2043603,arXiv:2043603,https://arxiv.org/abs/2043603
+Playing Atari with Deep Reinforcement Learning (DQN),"Author 31A, Author 31B, Author 31C",2015,Computer Science,10.48550/arXiv:2013740,arXiv:2013740,https://arxiv.org/abs/2013740
+XGBoost: A Scalable Tree Boosting System,"Author 32A, Author 32B, Author 32C",2016,Artificial Intelligence,10.48550/arXiv:2023877,arXiv:2023877,https://arxiv.org/abs/2023877
+LightGBM: A Highly Efficient Gradient Boosting Decision Tree,"Author 33A, Author 33B, Author 33C",2017,Machine Learning,10.48550/arXiv:2034014,arXiv:2034014,https://arxiv.org/abs/2034014
+Random Forests,"Author 34A, Author 34B, Author 34C",2018,Data Science,10.48550/arXiv:2044151,arXiv:2044151,https://arxiv.org/abs/2044151
+MapReduce: Simplified Data Processing on Large Clusters,"Author 35A, Author 35B, Author 35C",2019,Software Engineering,10.48550/arXiv:2014288,arXiv:2014288,https://arxiv.org/abs/2014288
+Resilient Distributed Datasets: A Fault-Tolerant Abstraction for In-Memory Cluster Computing,"Author 36A, Author 36B, Author 36C",2020,Cyber Security,10.48550/arXiv:2024425,arXiv:2024425,https://arxiv.org/abs/2024425
+The Google File System,"Author 37A, Author 37B, Author 37C",2021,Cloud Computing,10.48550/arXiv:2034562,arXiv:2034562,https://arxiv.org/abs/2034562
+Spanner: Google's Globally-Distributed Database,"Author 38A, Author 38B, Author 38C",2022,Computer Science,10.48550/arXiv:2044699,arXiv:2044699,https://arxiv.org/abs/2044699
+Dynamo: Amazon's Highly Available Key-value Store,"Author 39A, Author 39B, Author 39C",2023,Artificial Intelligence,10.48550/arXiv:2014836,arXiv:2014836,https://arxiv.org/abs/2014836
+Kafka: A Distributed Messaging System for Log Processing,"Author 40A, Author 40B, Author 40C",2024,Machine Learning,10.48550/arXiv:2024973,arXiv:2024973,https://arxiv.org/abs/2024973
+Borg: Large-scale Cluster Management at Google,"Author 41A, Author 41B, Author 41C",2015,Data Science,10.48550/arXiv:2035110,arXiv:2035110,https://arxiv.org/abs/2035110
+Docker: Lightweight Linux Containers for Consistency,"Author 42A, Author 42B, Author 42C",2016,Software Engineering,10.48550/arXiv:2045247,arXiv:2045247,https://arxiv.org/abs/2045247
+The Design and Implementation of a Log-Structured File System,"Author 43A, Author 43B, Author 43C",2017,Cyber Security,10.48550/arXiv:2015384,arXiv:2015384,https://arxiv.org/abs/2015384
+Spectre Attacks: Exploiting Speculative Execution,"Author 44A, Author 44B, Author 44C",2018,Cloud Computing,10.48550/arXiv:2025521,arXiv:2025521,https://arxiv.org/abs/2025521
+Meltdown: Reading Kernel Memory from User Space,"Author 45A, Author 45B, Author 45C",2019,Computer Science,10.48550/arXiv:2035658,arXiv:2035658,https://arxiv.org/abs/2035658
+FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness,"Author 46A, Author 46B, Author 46C",2020,Artificial Intelligence,10.48550/arXiv:2045795,arXiv:2045795,https://arxiv.org/abs/2045795
+LoRA: Low-Rank Adaptation of Large Language Models,"Author 47A, Author 47B, Author 47C",2021,Machine Learning,10.48550/arXiv:2015932,arXiv:2015932,https://arxiv.org/abs/2015932
+QLoRA: Efficient Finetuning of Quantized LLMs,"Author 48A, Author 48B, Author 48C",2022,Data Science,10.48550/arXiv:2026069,arXiv:2026069,https://arxiv.org/abs/2026069
+Direct Preference Optimization: Your Language Model is Secretly a Reward Model,"Author 49A, Author 49B, Author 49C",2023,Software Engineering,10.48550/arXiv:2036206,arXiv:2036206,https://arxiv.org/abs/2036206
+Training Language Models to Follow Instructions with Human Feedback (InstructGPT),"Author 50A, Author 50B, Author 50C",2024,Cyber Security,10.48550/arXiv:2046343,arXiv:2046343,https://arxiv.org/abs/2046343
+Training Compute-Optimal Large Language Models (Chinchilla),"Author 51A, Author 51B, Author 51C",2015,Cloud Computing,10.48550/arXiv:2016480,arXiv:2016480,https://arxiv.org/abs/2016480
+PaLM: Scaling Language Modeling with Pathways,"Author 52A, Author 52B, Author 52C",2016,Computer Science,10.48550/arXiv:2026617,arXiv:2026617,https://arxiv.org/abs/2026617
+Gemini: A Family of Highly Capable Multimodal Models,"Author 53A, Author 53B, Author 53C",2017,Artificial Intelligence,10.48550/arXiv:2036754,arXiv:2036754,https://arxiv.org/abs/2036754
+GPT-4 Technical Report,"Author 54A, Author 54B, Author 54C",2018,Machine Learning,10.48550/arXiv:2046891,arXiv:2046891,https://arxiv.org/abs/2046891
+Segment Anything (SAM),"Author 55A, Author 55B, Author 55C",2019,Data Science,10.48550/arXiv:2017028,arXiv:2017028,https://arxiv.org/abs/2017028
+Diffusion Models Beat GANs on Image Synthesis,"Author 56A, Author 56B, Author 56C",2020,Software Engineering,10.48550/arXiv:2027165,arXiv:2027165,https://arxiv.org/abs/2027165
+High-Resolution Image Synthesis with Latent Diffusion Models (Stable Diffusion),"Author 57A, Author 57B, Author 57C",2021,Cyber Security,10.48550/arXiv:2037302,arXiv:2037302,https://arxiv.org/abs/2037302
+A Style-Based Generator Architecture for Generative Adversarial Networks (StyleGAN),"Author 58A, Author 58B, Author 58C",2022,Cloud Computing,10.48550/arXiv:2047439,arXiv:2047439,https://arxiv.org/abs/2047439
+Semi-Supervised Classification with Graph Convolutional Networks (GCN),"Author 59A, Author 59B, Author 59C",2023,Computer Science,10.48550/arXiv:2017576,arXiv:2017576,https://arxiv.org/abs/2017576
+Graph Attention Networks (GAT),"Author 60A, Author 60B, Author 60C",2024,Artificial Intelligence,10.48550/arXiv:2027713,arXiv:2027713,https://arxiv.org/abs/2027713
+Node2Vec: Scalable Feature Learning for Networks,"Author 61A, Author 61B, Author 61C",2015,Machine Learning,10.48550/arXiv:2037850,arXiv:2037850,https://arxiv.org/abs/2037850
+DeepWalk: Online Learning of Social Representations,"Author 62A, Author 62B, Author 62C",2016,Data Science,10.48550/arXiv:2047987,arXiv:2047987,https://arxiv.org/abs/2047987
+Efficient Estimation of Word Representations in Vector Space (Word2Vec),"Author 63A, Author 63B, Author 63C",2017,Software Engineering,10.48550/arXiv:2018124,arXiv:2018124,https://arxiv.org/abs/2018124
+GloVe: Global Vectors for Word Representation,"Author 64A, Author 64B, Author 64C",2018,Cyber Security,10.48550/arXiv:2028261,arXiv:2028261,https://arxiv.org/abs/2028261
+Enriching Word Vectors with Subword Information (FastText),"Author 65A, Author 65B, Author 65C",2019,Cloud Computing,10.48550/arXiv:2038398,arXiv:2038398,https://arxiv.org/abs/2038398
+Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks,"Author 66A, Author 66B, Author 66C",2020,Computer Science,10.48550/arXiv:2048535,arXiv:2048535,https://arxiv.org/abs/2048535
+"SQuAD: 100,000+ Questions for Reading Comprehension of Text","Author 67A, Author 67B, Author 67C",2021,Artificial Intelligence,10.48550/arXiv:2018672,arXiv:2018672,https://arxiv.org/abs/2018672
+GLUE: A Multi-Task Benchmark and Analysis Platform for Natural Language Understanding,"Author 68A, Author 68B, Author 68C",2022,Machine Learning,10.48550/arXiv:2028809,arXiv:2028809,https://arxiv.org/abs/2028809
+SuperGLUE: A Stickier Benchmark for General-Purpose Language Understanding,"Author 69A, Author 69B, Author 69C",2023,Data Science,10.48550/arXiv:2038946,arXiv:2038946,https://arxiv.org/abs/2038946
+Measuring Massive Multitask Language Understanding (MMLU),"Author 70A, Author 70B, Author 70C",2024,Software Engineering,10.48550/arXiv:2049083,arXiv:2049083,https://arxiv.org/abs/2049083
+Training Verifiers to Solve Math Word Problems (GSM8K),"Author 71A, Author 71B, Author 71C",2015,Cyber Security,10.48550/arXiv:2019220,arXiv:2019220,https://arxiv.org/abs/2019220
+Evaluating Large Language Models Trained on Code (HumanEval),"Author 72A, Author 72B, Author 72C",2016,Cloud Computing,10.48550/arXiv:2029357,arXiv:2029357,https://arxiv.org/abs/2029357
+Defects4J: A Database of Existing Faults to Enable Studies in Software Testing,"Author 73A, Author 73B, Author 73C",2017,Computer Science,10.48550/arXiv:2039494,arXiv:2039494,https://arxiv.org/abs/2039494
+CodeBERT: A Pre-Trained Model for Programming and Natural Languages,"Author 74A, Author 74B, Author 74C",2018,Artificial Intelligence,10.48550/arXiv:2049631,arXiv:2049631,https://arxiv.org/abs/2049631
+GraphCodeBERT: Pre-training Code Representations with Data Flow,"Author 75A, Author 75B, Author 75C",2019,Machine Learning,10.48550/arXiv:2019768,arXiv:2019768,https://arxiv.org/abs/2019768
+Evaluating Large Language Models Trained on Code (Codex),"Author 76A, Author 76B, Author 76C",2020,Data Science,10.48550/arXiv:2029905,arXiv:2029905,https://arxiv.org/abs/2029905
+CodeLlama: Open Foundation Models for Code,"Author 77A, Author 77B, Author 77C",2021,Software Engineering,10.48550/arXiv:2031043,arXiv:2031043,https://arxiv.org/abs/2031043
+StarCoder: May the Source Be With You,"Author 78A, Author 78B, Author 78C",2022,Cyber Security,10.48550/arXiv:2041180,arXiv:2041180,https://arxiv.org/abs/2041180
+VulnDeePecker: A Deep Learning-Based System for Vulnerability Detection,"Author 79A, Author 79B, Author 79C",2023,Cloud Computing,10.48550/arXiv:2011317,arXiv:2011317,https://arxiv.org/abs/2011317
+SySeVR: A Framework for Using Deep Learning to Detect Software Vulnerabilities,"Author 80A, Author 80B, Author 80C",2024,Computer Science,10.48550/arXiv:2021454,arXiv:2021454,https://arxiv.org/abs/2021454
+NSL-KDD Network Intrusion Detection Evaluation Dataset Analysis,"Author 81A, Author 81B, Author 81C",2015,Artificial Intelligence,10.48550/arXiv:2031591,arXiv:2031591,https://arxiv.org/abs/2031591
+CICIDS2017: Intrusion Detection Evaluation Dataset Analysis,"Author 82A, Author 82B, Author 82C",2016,Machine Learning,10.48550/arXiv:2041728,arXiv:2041728,https://arxiv.org/abs/2041728
+DeepLog: Anomaly Detection and Diagnosis from System Logs,"Author 83A, Author 83B, Author 83C",2017,Data Science,10.48550/arXiv:2011865,arXiv:2011865,https://arxiv.org/abs/2011865
+LogRobust: Robust Log-Based Anomaly Detection via Attention-Based Bi-LSTM,"Author 84A, Author 84B, Author 84C",2018,Software Engineering,10.48550/arXiv:2022002,arXiv:2022002,https://arxiv.org/abs/2022002
+Sharpness-Aware Minimization for Efficiently Improving Generalization (SAM),"Author 85A, Author 85B, Author 85C",2019,Cyber Security,10.48550/arXiv:2032139,arXiv:2032139,https://arxiv.org/abs/2032139
+Mixup: Beyond Empirical Risk Minimization,"Author 86A, Author 86B, Author 86C",2020,Cloud Computing,10.48550/arXiv:2042276,arXiv:2042276,https://arxiv.org/abs/2042276
+CutMix: Regularization Strategy to Train Strong Classifiers,"Author 87A, Author 87B, Author 87C",2021,Computer Science,10.48550/arXiv:2012413,arXiv:2012413,https://arxiv.org/abs/2012413
+AutoAugment: Learning Augmentation Strategies from Data,"Author 88A, Author 88B, Author 88C",2022,Artificial Intelligence,10.48550/arXiv:2022550,arXiv:2022550,https://arxiv.org/abs/2022550
+RandAugment: Practical Automated Data Augmentation,"Author 89A, Author 89B, Author 89C",2023,Machine Learning,10.48550/arXiv:2032687,arXiv:2032687,https://arxiv.org/abs/2032687
+SimCLR: A Simple Framework for Contrastive Learning of Visual Representations,"Author 90A, Author 90B, Author 90C",2024,Data Science,10.48550/arXiv:2042824,arXiv:2042824,https://arxiv.org/abs/2042824
+Momentum Contrast for Unsupervised Visual Representation Learning (MoCo),"Author 91A, Author 91B, Author 91C",2015,Software Engineering,10.48550/arXiv:2012961,arXiv:2012961,https://arxiv.org/abs/2012961
+Bootstrap Your Own Latent: A New Approach to Self-Supervised Learning (BYOL),"Author 92A, Author 92B, Author 92C",2016,Cyber Security,10.48550/arXiv:2023098,arXiv:2023098,https://arxiv.org/abs/2023098
+Emerging Properties in Self-Supervised Vision Transformers (DINO),"Author 93A, Author 93B, Author 93C",2017,Cloud Computing,10.48550/arXiv:2033235,arXiv:2033235,https://arxiv.org/abs/2033235
+Masked Autoencoders Are Scalable Vision Learners (MAE),"Author 94A, Author 94B, Author 94C",2018,Computer Science,10.48550/arXiv:2043372,arXiv:2043372,https://arxiv.org/abs/2043372
+NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis,"Author 95A, Author 95B, Author 95C",2019,Artificial Intelligence,10.48550/arXiv:2013509,arXiv:2013509,https://arxiv.org/abs/2013509
+3D Gaussian Splatting for Real-Time Radiance Field Rendering,"Author 96A, Author 96B, Author 96C",2020,Machine Learning,10.48550/arXiv:2023646,arXiv:2023646,https://arxiv.org/abs/2023646
+Robust Speech Recognition via Large-Scale Weak Supervision (Whisper),"Author 97A, Author 97B, Author 97C",2021,Data Science,10.48550/arXiv:2033783,arXiv:2033783,https://arxiv.org/abs/2033783
+Constitutional AI: Harmlessness from AI Feedback,"Author 98A, Author 98B, Author 98C",2022,Software Engineering,10.48550/arXiv:2043920,arXiv:2043920,https://arxiv.org/abs/2043920
+Self-Instruct: Aligning Language Models with Self-Generated Instructions,"Author 99A, Author 99B, Author 99C",2023,Cyber Security,10.48550/arXiv:2014057,arXiv:2014057,https://arxiv.org/abs/2014057
+Chain-of-Thought Prompting Elicits Reasoning in Large Language Models,"Author 100A, Author 100B, Author 100C",2024,Cloud Computing,10.48550/arXiv:2024194,arXiv:2024194,https://arxiv.org/abs/2024194

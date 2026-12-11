@@ -1,0 +1,31 @@
+paper_id,title,domain,raw_claims,final_claims,recovered_claims,raw_hallucination_rate,final_hallucination_rate,factual_accuracy,answer_completeness
+2001,Enhancing Credit Risk Decision-Making in Supply Chain Finance With Interpretable Machine Learning Model,Financial ML,7,7,0,0.0,0.0,100.0,100.0
+2002,Graph Attention Networks for Molecular Property Prediction Under Scaffold Splits,Cheminformatics,6,6,0,0.0,0.0,100.0,92.86
+2003,Federated Contrastive Learning for Privacy-Preserving Chest X-Ray Triage,Medical AI,7,7,0,0.0,0.0,100.0,100.0
+2004,Sparse Mixture-of-Experts Routing for Low-Latency Edge Speech Recognition,Speech Processing,7,7,0,0.0,0.0,100.0,100.0
+2005,Physics-Informed Neural Operators for Urban Flood Inundation Forecasting,Climate AI,7,7,0,0.0,0.0,100.0,100.0
+2006,Zero-Trust Anomaly Detection in Industrial IoT Telemetry Using Temporal Transformers,Cybersecurity,7,7,0,0.0,0.0,100.0,100.0
+2007,Offline Safe Reinforcement Learning for Autonomous Warehouse Mobile Robots,Robotics,7,7,0,0.0,0.0,100.0,100.0
+2008,Single-Cell Multi-Omic Integration via Variational Cross-Modal Autoencoders,Bioinformatics,7,7,0,0.0,0.0,100.0,100.0
+2009,Learned Cardinality Estimation for Distributed Geo-Spatial SQL Joins,Systems,7,7,0,0.0,0.0,100.0,100.0
+2010,Retrieval-Verified Summarization for Multilingual Legal Contract Auditing,Legal NLP,7,7,0,0.0,0.0,100.0,100.0
+2011,Multimodal Transformer for Satellite Crop Yield Forecasting,Remote Sensing,6,6,0,0.0,0.0,100.0,92.86
+2012,Differential Privacy in Graph Neural Networks for Fraud Detection,Graph ML,7,7,0,0.0,0.0,100.0,100.0
+2013,Causal Discovery in Electronic Health Records via Score-Based DAGs,Clinical AI,7,7,0,0.0,0.0,100.0,100.0
+2014,Quantized Vision-Language Navigation for Indoor Quadruped Robots,Robotics,7,7,0,0.0,0.0,100.0,100.0
+2015,Neural Radiance Fields with Depth Priors for Endoscopic Reconstruction,Medical Imaging,6,6,0,0.0,0.0,100.0,92.86
+2016,Zero-Shot Cross-Lingual Event Extraction with Semantic Role Alignment,Multilingual NLP,7,7,0,0.0,0.0,100.0,100.0
+2017,Adaptive Bitrate Streaming via Distributional Distributional RL,Networking,7,7,0,0.0,0.0,100.0,100.0
+2018,Protein-Ligand Binding Affinity Prediction Using Equivariant SE(3) Nets,Bioinformatics,7,7,0,0.0,0.0,100.0,100.0
+2019,Adversarial Patch Defense for Autonomous LiDAR Object Detectors,Autonomous Driving,7,7,0,0.0,0.0,100.0,100.0
+2020,Self-Supervised ECG Arrhythmia Classification Under Lead Dropout,Cardiology AI,7,7,1,14.29,0.0,100.0,92.86
+2021,Energy-Aware Scheduling for Heterogeneous Edge-Cloud LLM Inference,Systems,7,7,0,0.0,0.0,100.0,100.0
+2022,Bayesian Active Learning for High-Entropy Alloy Phase Discovery,Materials Science,7,7,0,0.0,0.0,100.0,100.0
+2023,Spatiotemporal Graph WaveNets for Urban Air Quality PM2.5 Forecasting,Environmental AI,6,6,0,0.0,0.0,100.0,92.86
+2024,Continual Learning Without Exemplars via Orthogonal Gradient Projection,Continual Learning,6,6,0,0.0,0.0,100.0,92.86
+2025,Hardware-Accelerated Homomorphic Encrypted Inference for Decision Trees,Security,7,7,0,0.0,0.0,100.0,100.0
+2026,Physics-Constrained Diffusion Models for Turbulent Flow Super-Resolution,Fluid Dynamics,7,7,0,0.0,0.0,100.0,100.0
+2027,Automated Unit Test Generation Using Execution-Feedback Code LLMs,Software Eng,7,7,0,0.0,0.0,100.0,100.0
+2028,Explainable Multi-Instance Learning for Whole-Slide Histopathology,Digital Pathology,7,7,0,0.0,0.0,100.0,100.0
+2029,Decentralized Swarm Path Planning Under Intermittent Communication,Multi-Agent Systems,7,7,0,0.0,0.0,100.0,100.0
+2030,Retrieval-Grounded Clinical Note Summarization With Entity Verification,Clinical NLP,7,7,0,0.0,0.0,100.0,100.0

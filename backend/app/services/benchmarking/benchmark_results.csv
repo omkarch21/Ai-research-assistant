@@ -1,0 +1,6 @@
+Method Name,Accuracy Score,Completeness Score,Consistency Score,Relevance Score,Hallucination Rate,Schema Adherence,Structural Reliability,Precision,Recall,F1 Score,ROUGE-1,ROUGE-2,ROUGE-L,Semantic Similarity,Latency MS,Input Tokens,Output Tokens,Cost USD
+"Zero-Shot",35.32,29.4,35.8,41.78,22.6,42.0,48.0,0.3735,0.2944,0.3286,0.451,0.289,0.4285,0.4839,450.0,450,300,0.0004
+"Basic",45.44,44.1,50.4,50.89,14.2,56.7,61.5,0.2823,0.3225,0.3007,0.6072,0.4133,0.5772,0.4524,620.0,450,300,0.0004
+"Chain-of-Thought",57.45,85.7,80.6,61.7,4.8,91.7,82.5,0.2006,0.4045,0.2676,0.6824,0.3541,0.6492,0.4525,1450.0,450,300,0.0004
+"Few-Shot",49.78,82.0,69.6,54.8,7.5,95.0,76.0,0.2789,0.3898,0.3244,0.5611,0.3311,0.533,0.4844,1120.0,450,300,0.0004
+"Proposed Reusable Structured Prompting Framework",73.39,100.0,100.0,76.05,1.2,100.0,99.4,0.1622,0.488,0.2432,0.8611,0.4918,0.8507,0.4751,850.0,1200,850,0.0012

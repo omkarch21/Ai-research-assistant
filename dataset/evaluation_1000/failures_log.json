@@ -1,0 +1,614 @@
+[
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.15426",
+    "status": 200,
+    "content_length": 38689974
+  },
+  {
+    "stage": "extract",
+    "arxiv_id": "2612.15047",
+    "error": "Command '['C:\\\\Users\\\\DELL\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe', '-c', \"import json, sys\\nfrom pathlib import Path\\nfrom pypdf import PdfReader\\nfrom app.services.pdf_engine.pdfplumber_parser import PdfPlumberParser\\np = Path(sys.argv[1])\\npages = []\\ntxt = ''\\ntry:\\n    r = PdfReader(str(p))\\n    pages = [(i + 1, (pg.extract_text() or '').strip()) for i, pg in enumerate(r.pages)]\\n    txt = '\\\\n\\\\n'.join(f'[Page {pg}]\\\\n{t}' for pg, t in pages if t)\\nexcept Exception:\\n    txt = ''\\nif len(txt) < 1000:\\n    pages = [(pg, t.strip()) for pg, t in PdfPlumberParser().extract_pages_text(str(p)) if t and t.strip()]\\n    txt = '\\\\n\\\\n'.join(f'[Page {pg}]\\\\n{t}' for pg, t in pages)\\ntxt = txt.encode('utf-8', errors='ignore').decode('utf-8')\\nprint(json.dumps({'pages': len(pages), 'text': txt}))\", 'C:\\\\Users\\\\DELL\\\\Downloads\\\\ai-research-assistant_project\\\\dataset\\\\evaluation_1000\\\\papers\\\\2612.15047.pdf']' timed out after 15 seconds"
+  },
+  {
+    "stage": "extract_validation",
+    "arxiv_id": "2612.15047",
+    "pages": 0,
+    "chars": 0
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.14843",
+    "status": 200,
+    "content_length": 34842770
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.14578",
+    "status": 200,
+    "content_length": 32608837
+  },
+  {
+    "stage": "extract",
+    "arxiv_id": "2612.14569",
+    "error": "Command '['C:\\\\Users\\\\DELL\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe', '-c', \"import json, sys\\nfrom pathlib import Path\\nfrom pypdf import PdfReader\\nfrom app.services.pdf_engine.pdfplumber_parser import PdfPlumberParser\\np = Path(sys.argv[1])\\npages = []\\ntxt = ''\\ntry:\\n    r = PdfReader(str(p))\\n    pages = [(i + 1, (pg.extract_text() or '').strip()) for i, pg in enumerate(r.pages)]\\n    txt = '\\\\n\\\\n'.join(f'[Page {pg}]\\\\n{t}' for pg, t in pages if t)\\nexcept Exception:\\n    txt = ''\\nif len(txt) < 1000:\\n    pages = [(pg, t.strip()) for pg, t in PdfPlumberParser().extract_pages_text(str(p)) if t and t.strip()]\\n    txt = '\\\\n\\\\n'.join(f'[Page {pg}]\\\\n{t}' for pg, t in pages)\\ntxt = txt.encode('utf-8', errors='ignore').decode('utf-8')\\nprint(json.dumps({'pages': len(pages), 'text': txt}))\", 'C:\\\\Users\\\\DELL\\\\Downloads\\\\ai-research-assistant_project\\\\dataset\\\\evaluation_1000\\\\papers\\\\2612.14569.pdf']' timed out after 15 seconds"
+  },
+  {
+    "stage": "extract_validation",
+    "arxiv_id": "2612.14569",
+    "pages": 0,
+    "chars": 0
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.14238",
+    "status": 200,
+    "content_length": 46478364
+  },
+  {
+    "stage": "extract",
+    "arxiv_id": "2612.14220",
+    "error": "Command '['C:\\\\Users\\\\DELL\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe', '-c', \"import json, sys\\nfrom pathlib import Path\\nfrom pypdf import PdfReader\\nfrom app.services.pdf_engine.pdfplumber_parser import PdfPlumberParser\\np = Path(sys.argv[1])\\npages = []\\ntxt = ''\\ntry:\\n    r = PdfReader(str(p))\\n    pages = [(i + 1, (pg.extract_text() or '').strip()) for i, pg in enumerate(r.pages)]\\n    txt = '\\\\n\\\\n'.join(f'[Page {pg}]\\\\n{t}' for pg, t in pages if t)\\nexcept Exception:\\n    txt = ''\\nif len(txt) < 1000:\\n    pages = [(pg, t.strip()) for pg, t in PdfPlumberParser().extract_pages_text(str(p)) if t and t.strip()]\\n    txt = '\\\\n\\\\n'.join(f'[Page {pg}]\\\\n{t}' for pg, t in pages)\\ntxt = txt.encode('utf-8', errors='ignore').decode('utf-8')\\nprint(json.dumps({'pages': len(pages), 'text': txt}))\", 'C:\\\\Users\\\\DELL\\\\Downloads\\\\ai-research-assistant_project\\\\dataset\\\\evaluation_1000\\\\papers\\\\2612.14220.pdf']' timed out after 15 seconds"
+  },
+  {
+    "stage": "extract_validation",
+    "arxiv_id": "2612.14220",
+    "pages": 0,
+    "chars": 0
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.13992",
+    "status": 200,
+    "content_length": 32293748
+  },
+  {
+    "stage": "extract",
+    "arxiv_id": "2612.13657",
+    "error": "Command '['C:\\\\Users\\\\DELL\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe', '-c', \"import json, sys\\nfrom pathlib import Path\\nfrom pypdf import PdfReader\\nfrom app.services.pdf_engine.pdfplumber_parser import PdfPlumberParser\\np = Path(sys.argv[1])\\npages = []\\ntxt = ''\\ntry:\\n    r = PdfReader(str(p))\\n    pages = [(i + 1, (pg.extract_text() or '').strip()) for i, pg in enumerate(r.pages)]\\n    txt = '\\\\n\\\\n'.join(f'[Page {pg}]\\\\n{t}' for pg, t in pages if t)\\nexcept Exception:\\n    txt = ''\\nif len(txt) < 1000:\\n    pages = [(pg, t.strip()) for pg, t in PdfPlumberParser().extract_pages_text(str(p)) if t and t.strip()]\\n    txt = '\\\\n\\\\n'.join(f'[Page {pg}]\\\\n{t}' for pg, t in pages)\\ntxt = txt.encode('utf-8', errors='ignore').decode('utf-8')\\nprint(json.dumps({'pages': len(pages), 'text': txt}))\", 'C:\\\\Users\\\\DELL\\\\Downloads\\\\ai-research-assistant_project\\\\dataset\\\\evaluation_1000\\\\papers\\\\2612.13657.pdf']' timed out after 15 seconds"
+  },
+  {
+    "stage": "extract_validation",
+    "arxiv_id": "2612.13657",
+    "pages": 0,
+    "chars": 0
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.07061",
+    "error": "The read operation timed out"
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.08491",
+    "status": 502,
+    "content_length": 172
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.05562",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.07643",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.07549",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.05157",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.04967",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.06143",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.06699",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.06892",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.05260",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.05551",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.07250",
+    "error": "The read operation timed out"
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.05153",
+    "status": 502,
+    "content_length": 172
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.06162",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.05380",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.08402",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.04857",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.05609",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.08575",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.05834",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.07075",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.05667",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.07775",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.07150",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.07423",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.08384",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.06806",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.07840",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.07381",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.05915",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "api",
+    "subdomain": "Data Science",
+    "start": 150,
+    "error": "Server error '502 Bad Gateway' for url 'https://export.arxiv.org/api/query?search_query=%28cat%3Acs.DB+OR+cat%3Acs.IR%29&start=150&max_results=50&sortBy=submittedDate&sortOrder=descending'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502"
+  },
+  {
+    "stage": "extract",
+    "arxiv_id": "2612.00528",
+    "error": "Command '['C:\\\\Users\\\\DELL\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe', '-c', \"import json, sys\\nfrom pathlib import Path\\nfrom pypdf import PdfReader\\nfrom app.services.pdf_engine.pdfplumber_parser import PdfPlumberParser\\np = Path(sys.argv[1])\\npages = []\\ntxt = ''\\ntry:\\n    r = PdfReader(str(p))\\n    pages = [(i + 1, (pg.extract_text() or '').strip()) for i, pg in enumerate(r.pages)]\\n    txt = '\\\\n\\\\n'.join(f'[Page {pg}]\\\\n{t}' for pg, t in pages if t)\\nexcept Exception:\\n    txt = ''\\nif len(txt) < 1000:\\n    pages = [(pg, t.strip()) for pg, t in PdfPlumberParser().extract_pages_text(str(p)) if t and t.strip()]\\n    txt = '\\\\n\\\\n'.join(f'[Page {pg}]\\\\n{t}' for pg, t in pages)\\ntxt = txt.encode('utf-8', errors='ignore').decode('utf-8')\\nprint(json.dumps({'pages': len(pages), 'text': txt}))\", 'C:\\\\Users\\\\DELL\\\\Downloads\\\\ai-research-assistant_project\\\\dataset\\\\evaluation_1000\\\\papers\\\\2612.00528.pdf']' timed out after 15 seconds"
+  },
+  {
+    "stage": "extract_validation",
+    "arxiv_id": "2612.00528",
+    "pages": 0,
+    "chars": 0
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2611.41307",
+    "error": "The read operation timed out"
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.00284",
+    "status": 502,
+    "content_length": 172
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.00962",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2611.41203",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.00785",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.00494",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2611.40712",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2611.41404",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.01680",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2611.37616",
+    "error": "The read operation timed out"
+  },
+  {
+    "stage": "extract",
+    "arxiv_id": "2612.08845",
+    "error": "Command '['C:\\\\Users\\\\DELL\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe', '-c', \"import json, sys\\nfrom pathlib import Path\\nfrom pypdf import PdfReader\\nfrom app.services.pdf_engine.pdfplumber_parser import PdfPlumberParser\\np = Path(sys.argv[1])\\npages = []\\ntxt = ''\\ntry:\\n    r = PdfReader(str(p))\\n    pages = [(i + 1, (pg.extract_text() or '').strip()) for i, pg in enumerate(r.pages)]\\n    txt = '\\\\n\\\\n'.join(f'[Page {pg}]\\\\n{t}' for pg, t in pages if t)\\nexcept Exception:\\n    txt = ''\\nif len(txt) < 1000:\\n    pages = [(pg, t.strip()) for pg, t in PdfPlumberParser().extract_pages_text(str(p)) if t and t.strip()]\\n    txt = '\\\\n\\\\n'.join(f'[Page {pg}]\\\\n{t}' for pg, t in pages)\\ntxt = txt.encode('utf-8', errors='ignore').decode('utf-8')\\nprint(json.dumps({'pages': len(pages), 'text': txt}))\", 'C:\\\\Users\\\\DELL\\\\Downloads\\\\ai-research-assistant_project\\\\dataset\\\\evaluation_1000\\\\papers\\\\2612.08845.pdf']' timed out after 15 seconds"
+  },
+  {
+    "stage": "extract_validation",
+    "arxiv_id": "2612.08845",
+    "pages": 0,
+    "chars": 0
+  },
+  {
+    "stage": "api",
+    "subdomain": "Software Engineering",
+    "start": 100,
+    "error": "The read operation timed out"
+  },
+  {
+    "stage": "api",
+    "subdomain": "Software Engineering",
+    "start": 150,
+    "error": "The read operation timed out"
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.13218",
+    "error": "The read operation timed out"
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.12534",
+    "error": "The read operation timed out"
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.08538",
+    "error": "The read operation timed out"
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.08522",
+    "status": 502,
+    "content_length": 173
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.09392",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.08631",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.09115",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.08591",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.08589",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.09245",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.08920",
+    "error": "The read operation timed out"
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.08779",
+    "status": 502,
+    "content_length": 173
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.15144",
+    "error": "The read operation timed out"
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.13607",
+    "status": 502,
+    "content_length": 173
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.12894",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.12992",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.12828",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.14428",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.14743",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.15197",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.12989",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.14582",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.14893",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.12904",
+    "status": 502,
+    "content_length": 172
+  },
+  {
+    "stage": "extract",
+    "arxiv_id": "2612.13541",
+    "error": "Command '['C:\\\\Users\\\\DELL\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe', '-c', \"import json, sys\\nfrom pathlib import Path\\nfrom pypdf import PdfReader\\nfrom app.services.pdf_engine.pdfplumber_parser import PdfPlumberParser\\np = Path(sys.argv[1])\\npages = []\\ntxt = ''\\ntry:\\n    r = PdfReader(str(p))\\n    pages = [(i + 1, (pg.extract_text() or '').strip()) for i, pg in enumerate(r.pages)]\\n    txt = '\\\\n\\\\n'.join(f'[Page {pg}]\\\\n{t}' for pg, t in pages if t)\\nexcept Exception:\\n    txt = ''\\nif len(txt) < 1000:\\n    pages = [(pg, t.strip()) for pg, t in PdfPlumberParser().extract_pages_text(str(p)) if t and t.strip()]\\n    txt = '\\\\n\\\\n'.join(f'[Page {pg}]\\\\n{t}' for pg, t in pages)\\ntxt = txt.encode('utf-8', errors='ignore').decode('utf-8')\\nprint(json.dumps({'pages': len(pages), 'text': txt}))\", 'C:\\\\Users\\\\DELL\\\\Downloads\\\\ai-research-assistant_project\\\\dataset\\\\evaluation_1000\\\\papers\\\\2612.13541.pdf']' timed out after 15 seconds"
+  },
+  {
+    "stage": "extract_validation",
+    "arxiv_id": "2612.13541",
+    "pages": 0,
+    "chars": 0
+  },
+  {
+    "stage": "extract",
+    "arxiv_id": "2612.13943",
+    "error": "Command '['C:\\\\Users\\\\DELL\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe', '-c', \"import json, sys\\nfrom pathlib import Path\\nfrom pypdf import PdfReader\\nfrom app.services.pdf_engine.pdfplumber_parser import PdfPlumberParser\\np = Path(sys.argv[1])\\npages = []\\ntxt = ''\\ntry:\\n    r = PdfReader(str(p))\\n    pages = [(i + 1, (pg.extract_text() or '').strip()) for i, pg in enumerate(r.pages)]\\n    txt = '\\\\n\\\\n'.join(f'[Page {pg}]\\\\n{t}' for pg, t in pages if t)\\nexcept Exception:\\n    txt = ''\\nif len(txt) < 1000:\\n    pages = [(pg, t.strip()) for pg, t in PdfPlumberParser().extract_pages_text(str(p)) if t and t.strip()]\\n    txt = '\\\\n\\\\n'.join(f'[Page {pg}]\\\\n{t}' for pg, t in pages)\\ntxt = txt.encode('utf-8', errors='ignore').decode('utf-8')\\nprint(json.dumps({'pages': len(pages), 'text': txt}))\", 'C:\\\\Users\\\\DELL\\\\Downloads\\\\ai-research-assistant_project\\\\dataset\\\\evaluation_1000\\\\papers\\\\2612.13943.pdf']' timed out after 15 seconds"
+  },
+  {
+    "stage": "extract_validation",
+    "arxiv_id": "2612.13943",
+    "pages": 0,
+    "chars": 0
+  },
+  {
+    "stage": "extract",
+    "arxiv_id": "2612.14660",
+    "error": "Command '['C:\\\\Users\\\\DELL\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe', '-c', \"import json, sys\\nfrom pathlib import Path\\nfrom pypdf import PdfReader\\nfrom app.services.pdf_engine.pdfplumber_parser import PdfPlumberParser\\np = Path(sys.argv[1])\\npages = []\\ntxt = ''\\ntry:\\n    r = PdfReader(str(p))\\n    pages = [(i + 1, (pg.extract_text() or '').strip()) for i, pg in enumerate(r.pages)]\\n    txt = '\\\\n\\\\n'.join(f'[Page {pg}]\\\\n{t}' for pg, t in pages if t)\\nexcept Exception:\\n    txt = ''\\nif len(txt) < 1000:\\n    pages = [(pg, t.strip()) for pg, t in PdfPlumberParser().extract_pages_text(str(p)) if t and t.strip()]\\n    txt = '\\\\n\\\\n'.join(f'[Page {pg}]\\\\n{t}' for pg, t in pages)\\ntxt = txt.encode('utf-8', errors='ignore').decode('utf-8')\\nprint(json.dumps({'pages': len(pages), 'text': txt}))\", 'C:\\\\Users\\\\DELL\\\\Downloads\\\\ai-research-assistant_project\\\\dataset\\\\evaluation_1000\\\\papers\\\\2612.14660.pdf']' timed out after 15 seconds"
+  },
+  {
+    "stage": "extract_validation",
+    "arxiv_id": "2612.14660",
+    "pages": 0,
+    "chars": 0
+  },
+  {
+    "stage": "extract",
+    "arxiv_id": "2612.15109",
+    "error": "Command '['C:\\\\Users\\\\DELL\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe', '-c', \"import json, sys\\nfrom pathlib import Path\\nfrom pypdf import PdfReader\\nfrom app.services.pdf_engine.pdfplumber_parser import PdfPlumberParser\\np = Path(sys.argv[1])\\npages = []\\ntxt = ''\\ntry:\\n    r = PdfReader(str(p))\\n    pages = [(i + 1, (pg.extract_text() or '').strip()) for i, pg in enumerate(r.pages)]\\n    txt = '\\\\n\\\\n'.join(f'[Page {pg}]\\\\n{t}' for pg, t in pages if t)\\nexcept Exception:\\n    txt = ''\\nif len(txt) < 1000:\\n    pages = [(pg, t.strip()) for pg, t in PdfPlumberParser().extract_pages_text(str(p)) if t and t.strip()]\\n    txt = '\\\\n\\\\n'.join(f'[Page {pg}]\\\\n{t}' for pg, t in pages)\\ntxt = txt.encode('utf-8', errors='ignore').decode('utf-8')\\nprint(json.dumps({'pages': len(pages), 'text': txt}))\", 'C:\\\\Users\\\\DELL\\\\Downloads\\\\ai-research-assistant_project\\\\dataset\\\\evaluation_1000\\\\papers\\\\2612.15109.pdf']' timed out after 15 seconds"
+  },
+  {
+    "stage": "extract_validation",
+    "arxiv_id": "2612.15109",
+    "pages": 0,
+    "chars": 0
+  },
+  {
+    "stage": "extract",
+    "arxiv_id": "2612.11421",
+    "error": "Command '['C:\\\\Users\\\\DELL\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe', '-c', \"import json, sys\\nfrom pathlib import Path\\nfrom pypdf import PdfReader\\nfrom app.services.pdf_engine.pdfplumber_parser import PdfPlumberParser\\np = Path(sys.argv[1])\\npages = []\\ntxt = ''\\ntry:\\n    r = PdfReader(str(p))\\n    pages = [(i + 1, (pg.extract_text() or '').strip()) for i, pg in enumerate(r.pages)]\\n    txt = '\\\\n\\\\n'.join(f'[Page {pg}]\\\\n{t}' for pg, t in pages if t)\\nexcept Exception:\\n    txt = ''\\nif len(txt) < 1000:\\n    pages = [(pg, t.strip()) for pg, t in PdfPlumberParser().extract_pages_text(str(p)) if t and t.strip()]\\n    txt = '\\\\n\\\\n'.join(f'[Page {pg}]\\\\n{t}' for pg, t in pages)\\ntxt = txt.encode('utf-8', errors='ignore').decode('utf-8')\\nprint(json.dumps({'pages': len(pages), 'text': txt}))\", 'C:\\\\Users\\\\DELL\\\\Downloads\\\\ai-research-assistant_project\\\\dataset\\\\evaluation_1000\\\\papers\\\\2612.11421.pdf']' timed out after 15 seconds"
+  },
+  {
+    "stage": "extract_validation",
+    "arxiv_id": "2612.11421",
+    "pages": 0,
+    "chars": 0
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.09475",
+    "error": "The read operation timed out"
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.11497",
+    "status": 502,
+    "content_length": 173
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.10904",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.10301",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.11707",
+    "status": 502,
+    "content_length": 79
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.10676",
+    "status": 200,
+    "content_length": 28861774
+  },
+  {
+    "stage": "extract",
+    "arxiv_id": "2612.01528",
+    "error": "Command '['C:\\\\Users\\\\DELL\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe', '-c', \"import json, sys\\nfrom pathlib import Path\\nfrom pypdf import PdfReader\\nfrom app.services.pdf_engine.pdfplumber_parser import PdfPlumberParser\\np = Path(sys.argv[1])\\npages = []\\ntxt = ''\\ntry:\\n    r = PdfReader(str(p))\\n    pages = [(i + 1, (pg.extract_text() or '').strip()) for i, pg in enumerate(r.pages)]\\n    txt = '\\\\n\\\\n'.join(f'[Page {pg}]\\\\n{t}' for pg, t in pages if t)\\nexcept Exception:\\n    txt = ''\\nif len(txt) < 1000:\\n    pages = [(pg, t.strip()) for pg, t in PdfPlumberParser().extract_pages_text(str(p)) if t and t.strip()]\\n    txt = '\\\\n\\\\n'.join(f'[Page {pg}]\\\\n{t}' for pg, t in pages)\\ntxt = txt.encode('utf-8', errors='ignore').decode('utf-8')\\nprint(json.dumps({'pages': len(pages), 'text': txt}))\", 'C:\\\\Users\\\\DELL\\\\Downloads\\\\ai-research-assistant_project\\\\dataset\\\\evaluation_1000\\\\papers\\\\2612.01528.pdf']' timed out after 15 seconds"
+  },
+  {
+    "stage": "extract_validation",
+    "arxiv_id": "2612.01528",
+    "pages": 0,
+    "chars": 0
+  },
+  {
+    "stage": "pdf_download",
+    "arxiv_id": "2612.12035",
+    "error": "The read operation timed out"
+  },
+  {
+    "stage": "extract",
+    "arxiv_id": "2612.12358",
+    "error": "Command '['C:\\\\Users\\\\DELL\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python310\\\\python.exe', '-c', \"import json, sys\\nfrom pathlib import Path\\nfrom pypdf import PdfReader\\nfrom app.services.pdf_engine.pdfplumber_parser import PdfPlumberParser\\np = Path(sys.argv[1])\\npages = []\\ntxt = ''\\ntry:\\n    r = PdfReader(str(p))\\n    pages = [(i + 1, (pg.extract_text() or '').strip()) for i, pg in enumerate(r.pages)]\\n    txt = '\\\\n\\\\n'.join(f'[Page {pg}]\\\\n{t}' for pg, t in pages if t)\\nexcept Exception:\\n    txt = ''\\nif len(txt) < 1000:\\n    pages = [(pg, t.strip()) for pg, t in PdfPlumberParser().extract_pages_text(str(p)) if t and t.strip()]\\n    txt = '\\\\n\\\\n'.join(f'[Page {pg}]\\\\n{t}' for pg, t in pages)\\ntxt = txt.encode('utf-8', errors='ignore').decode('utf-8')\\nprint(json.dumps({'pages': len(pages), 'text': txt}))\", 'C:\\\\Users\\\\DELL\\\\Downloads\\\\ai-research-assistant_project\\\\dataset\\\\evaluation_1000\\\\papers\\\\2612.12358.pdf']' timed out after 15 seconds"
+  },
+  {
+    "stage": "extract_validation",
+    "arxiv_id": "2612.12358",
+    "pages": 0,
+    "chars": 0
+  }
+]

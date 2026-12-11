@@ -1,0 +1,72 @@
+[
+  {
+    "q_id": "Q1_problem",
+    "category": "problem",
+    "answerable": true,
+    "field": "research_problem",
+    "question": "What core research problem does this paper address?"
+  },
+  {
+    "q_id": "Q2_objectives",
+    "category": "objectives",
+    "answerable": true,
+    "field": "objectives",
+    "question": "What are the main objectives of this paper?"
+  },
+  {
+    "q_id": "Q3_methodology",
+    "category": "methodology",
+    "answerable": true,
+    "field": "methodology",
+    "question": "What methodology or technical approach is proposed in this paper?"
+  },
+  {
+    "q_id": "Q4_datasets",
+    "category": "datasets",
+    "answerable": true,
+    "field": "dataset_analysis",
+    "question": "What datasets or benchmarks were used in this paper?"
+  },
+  {
+    "q_id": "Q5_metrics",
+    "category": "metrics",
+    "answerable": true,
+    "field": "evaluation_metrics",
+    "question": "What evaluation metrics were reported in this paper?"
+  },
+  {
+    "q_id": "Q6_results",
+    "category": "results",
+    "answerable": true,
+    "field": "results",
+    "question": "What key quantitative or empirical results were achieved?"
+  },
+  {
+    "q_id": "Q7_contributions",
+    "category": "contributions",
+    "answerable": true,
+    "field": "novel_contributions",
+    "question": "What are the main contributions of this paper?"
+  },
+  {
+    "q_id": "Q8_limitations",
+    "category": "limitations",
+    "answerable": true,
+    "field": "limitations",
+    "question": "What limitations or constraints did the authors report?"
+  },
+  {
+    "q_id": "Q9_unans_dataset",
+    "category": "unanswerable_missing_dataset",
+    "answerable": false,
+    "field": null,
+    "question": "Was the proprietary CERN-99K particle collision dataset used for evaluation in this paper?"
+  },
+  {
+    "q_id": "Q10_unans_unrelated",
+    "category": "unanswerable_unrelated",
+    "answerable": false,
+    "field": null,
+    "question": "What FDA 510(k) clearance number and AWS SageMaker dollar invoice ID were reported in this paper?"
+  }
+]

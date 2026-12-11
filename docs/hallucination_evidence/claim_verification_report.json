@@ -1,0 +1,1387 @@
+{
+  "num_papers": 100,
+  "overall_summary": {
+    "overall_hallucination_rate": 52.29,
+    "factual_accuracy_pct": 17.08,
+    "citation_precision_pct": 100.0,
+    "evidence_coverage_pct": 17.08,
+    "total_claims_evaluated": 4905,
+    "unsupported_claim_count": 2559,
+    "contradicted_claim_count": 6,
+    "partially_supported_claim_count": 1502
+  },
+  "strategy_comparison": [
+    {
+      "strategy": "Zero-Shot",
+      "total_claims": 400,
+      "supported_claims": 28,
+      "partially_supported_claims": 213,
+      "unsupported_claims": 159,
+      "contradicted_claims": 0,
+      "hallucination_rate": 39.75,
+      "factual_accuracy": 7.0,
+      "evidence_coverage": 7.0,
+      "unsupported_claim_rate": 39.75,
+      "citation_precision": 100.0,
+      "schema_adherence": 25.0
+    },
+    {
+      "strategy": "Basic",
+      "total_claims": 707,
+      "supported_claims": 183,
+      "partially_supported_claims": 154,
+      "unsupported_claims": 370,
+      "contradicted_claims": 0,
+      "hallucination_rate": 52.33,
+      "factual_accuracy": 25.88,
+      "evidence_coverage": 25.88,
+      "unsupported_claim_rate": 52.33,
+      "citation_precision": 100.0,
+      "schema_adherence": 41.67
+    },
+    {
+      "strategy": "Chain-of-Thought",
+      "total_claims": 1407,
+      "supported_claims": 27,
+      "partially_supported_claims": 152,
+      "unsupported_claims": 1225,
+      "contradicted_claims": 3,
+      "hallucination_rate": 87.28,
+      "factual_accuracy": 1.92,
+      "evidence_coverage": 1.92,
+      "unsupported_claim_rate": 87.06,
+      "citation_precision": 100.0,
+      "schema_adherence": 66.67
+    },
+    {
+      "strategy": "Few-Shot",
+      "total_claims": 1095,
+      "supported_claims": 91,
+      "partially_supported_claims": 196,
+      "unsupported_claims": 805,
+      "contradicted_claims": 3,
+      "hallucination_rate": 73.79,
+      "factual_accuracy": 8.31,
+      "evidence_coverage": 8.31,
+      "unsupported_claim_rate": 73.52,
+      "citation_precision": 100.0,
+      "schema_adherence": 66.67
+    },
+    {
+      "strategy": "Proposed Reusable Structured Prompting Framework",
+      "total_claims": 1296,
+      "supported_claims": 509,
+      "partially_supported_claims": 787,
+      "unsupported_claims": 0,
+      "contradicted_claims": 0,
+      "hallucination_rate": 0.0,
+      "factual_accuracy": 39.27,
+      "evidence_coverage": 39.27,
+      "unsupported_claim_rate": 0.0,
+      "citation_precision": 100.0,
+      "schema_adherence": 100.0
+    }
+  ],
+  "paper_wise_results": [
+    {
+      "paper_id": 1,
+      "title": "Attention Is All You Need",
+      "domain": "Artificial Intelligence",
+      "strategies": {
+        "Zero-Shot": {
+          "total_claims": 4,
+          "supported": 0,
+          "partially_supported": 1,
+          "unsupported": 3,
+          "contradicted": 0,
+          "hallucination_rate": 75.0,
+          "factual_accuracy": 0.0
+        },
+        "Basic": {
+          "total_claims": 8,
+          "supported": 0,
+          "partially_supported": 1,
+          "unsupported": 7,
+          "contradicted": 0,
+          "hallucination_rate": 87.5,
+          "factual_accuracy": 0.0
+        },
+        "Chain-of-Thought": {
+          "total_claims": 15,
+          "supported": 0,
+          "partially_supported": 0,
+          "unsupported": 15,
+          "contradicted": 0,
+          "hallucination_rate": 100.0,
+          "factual_accuracy": 0.0
+        },
+        "Few-Shot": {
+          "total_claims": 11,
+          "supported": 0,
+          "partially_supported": 1,
+          "unsupported": 10,
+          "contradicted": 0,
+          "hallucination_rate": 90.91,
+          "factual_accuracy": 0.0
+        },
+        "Proposed Reusable Structured Prompting Framework": {
+          "total_claims": 8,
+          "supported": 0,
+          "partially_supported": 8,
+          "unsupported": 0,
+          "contradicted": 0,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": 2,
+      "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "domain": "Machine Learning",
+      "strategies": {
+        "Zero-Shot": {
+          "total_claims": 4,
+          "supported": 0,
+          "partially_supported": 3,
+          "unsupported": 1,
+          "contradicted": 0,
+          "hallucination_rate": 25.0,
+          "factual_accuracy": 0.0
+        },
+        "Basic": {
+          "total_claims": 7,
+          "supported": 0,
+          "partially_supported": 3,
+          "unsupported": 4,
+          "contradicted": 0,
+          "hallucination_rate": 57.14,
+          "factual_accuracy": 0.0
+        },
+        "Chain-of-Thought": {
+          "total_claims": 14,
+          "supported": 0,
+          "partially_supported": 2,
+          "unsupported": 12,
+          "contradicted": 0,
+          "hallucination_rate": 85.71,
+          "factual_accuracy": 0.0
+        },
+        "Few-Shot": {
+          "total_claims": 11,
+          "supported": 0,
+          "partially_supported": 2,
+          "unsupported": 9,
+          "contradicted": 0,
+          "hallucination_rate": 81.82,
+          "factual_accuracy": 0.0
+        },
+        "Proposed Reusable Structured Prompting Framework": {
+          "total_claims": 12,
+          "supported": 3,
+          "partially_supported": 9,
+          "unsupported": 0,
+          "contradicted": 0,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 25.0
+        }
+      }
+    },
+    {
+      "paper_id": 3,
+      "title": "Deep Residual Learning for Image Recognition",
+      "domain": "Computer Science",
+      "strategies": {
+        "Zero-Shot": {
+          "total_claims": 4,
+          "supported": 0,
+          "partially_supported": 2,
+          "unsupported": 2,
+          "contradicted": 0,
+          "hallucination_rate": 50.0,
+          "factual_accuracy": 0.0
+        },
+        "Basic": {
+          "total_claims": 8,
+          "supported": 1,
+          "partially_supported": 3,
+          "unsupported": 4,
+          "contradicted": 0,
+          "hallucination_rate": 50.0,
+          "factual_accuracy": 12.5
+        },
+        "Chain-of-Thought": {
+          "total_claims": 15,
+          "supported": 2,
+          "partially_supported": 1,
+          "unsupported": 12,
+          "contradicted": 0,
+          "hallucination_rate": 80.0,
+          "factual_accuracy": 13.33
+        },
+        "Few-Shot": {
+          "total_claims": 11,
+          "supported": 1,
+          "partially_supported": 1,
+          "unsupported": 9,
+          "contradicted": 0,
+          "hallucination_rate": 81.82,
+          "factual_accuracy": 9.09
+        },
+        "Proposed Reusable Structured Prompting Framework": {
+          "total_claims": 11,
+          "supported": 4,
+          "partially_supported": 7,
+          "unsupported": 0,
+          "contradicted": 0,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 36.36
+        }
+      }
+    },
+    {
+      "paper_id": 4,
+      "title": "Language Models are Few-Shot Learners (GPT-3)",
+      "domain": "Artificial Intelligence",
+      "strategies": {
+        "Zero-Shot": {
+          "total_claims": 4,
+          "supported": 0,
+          "partially_supported": 1,
+          "unsupported": 3,
+          "contradicted": 0,
+          "hallucination_rate": 75.0,
+          "factual_accuracy": 0.0
+        },
+        "Basic": {
+          "total_claims": 7,
+          "supported": 0,
+          "partially_supported": 1,
+          "unsupported": 6,
+          "contradicted": 0,
+          "hallucination_rate": 85.71,
+          "factual_accuracy": 0.0
+        },
+        "Chain-of-Thought": {
+          "total_claims": 14,
+          "supported": 0,
+          "partially_supported": 0,
+          "unsupported": 14,
+          "contradicted": 0,
+          "hallucination_rate": 100.0,
+          "factual_accuracy": 0.0
+        },
+        "Few-Shot": {
+          "total_claims": 11,
+          "supported": 0,
+          "partially_supported": 1,
+          "unsupported": 10,
+          "contradicted": 0,
+          "hallucination_rate": 90.91,
+          "factual_accuracy": 0.0
+        },
+        "Proposed Reusable Structured Prompting Framework": {
+          "total_claims": 11,
+          "supported": 3,
+          "partially_supported": 8,
+          "unsupported": 0,
+          "contradicted": 0,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 27.27
+        }
+      }
+    },
+    {
+      "paper_id": 5,
+      "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale (ViT)",
+      "domain": "Machine Learning",
+      "strategies": {
+        "Zero-Shot": {
+          "total_claims": 4,
+          "supported": 0,
+          "partially_supported": 2,
+          "unsupported": 2,
+          "contradicted": 0,
+          "hallucination_rate": 50.0,
+          "factual_accuracy": 0.0
+        },
+        "Basic": {
+          "total_claims": 8,
+          "supported": 0,
+          "partially_supported": 3,
+          "unsupported": 5,
+          "contradicted": 0,
+          "hallucination_rate": 62.5,
+          "factual_accuracy": 0.0
+        },
+        "Chain-of-Thought": {
+          "total_claims": 15,
+          "supported": 0,
+          "partially_supported": 3,
+          "unsupported": 12,
+          "contradicted": 0,
+          "hallucination_rate": 80.0,
+          "factual_accuracy": 0.0
+        },
+        "Few-Shot": {
+          "total_claims": 11,
+          "supported": 0,
+          "partially_supported": 2,
+          "unsupported": 9,
+          "contradicted": 0,
+          "hallucination_rate": 81.82,
+          "factual_accuracy": 0.0
+        },
+        "Proposed Reusable Structured Prompting Framework": {
+          "total_claims": 11,
+          "supported": 0,
+          "partially_supported": 11,
+          "unsupported": 0,
+          "contradicted": 0,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 0.0
+        }
+      }
+    },
+    {
+      "paper_id": 6,
+      "title": "Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context",
+      "domain": "Data Science",
+      "strategies": {
+        "Zero-Shot": {
+          "total_claims": 4,
+          "supported": 0,
+          "partially_supported": 3,
+          "unsupported": 1,
+          "contradicted": 0,
+          "hallucination_rate": 25.0,
+          "factual_accuracy": 0.0
+        },
+        "Basic": {
+          "total_claims": 8,
+          "supported": 1,
+          "partially_supported": 3,
+          "unsupported": 4,
+          "contradicted": 0,
+          "hallucination_rate": 50.0,
+          "factual_accuracy": 12.5
+        },
+        "Chain-of-Thought": {
+          "total_claims": 15,
+          "supported": 2,
+          "partially_supported": 2,
+          "unsupported": 11,
+          "contradicted": 0,
+          "hallucination_rate": 73.33,
+          "factual_accuracy": 13.33
+        },
+        "Few-Shot": {
+          "total_claims": 11,
+          "supported": 1,
+          "partially_supported": 2,
+          "unsupported": 8,
+          "contradicted": 0,
+          "hallucination_rate": 72.73,
+          "factual_accuracy": 9.09
+        },
+        "Proposed Reusable Structured Prompting Framework": {
+          "total_claims": 14,
+          "supported": 4,
+          "partially_supported": 10,
+          "unsupported": 0,
+          "contradicted": 0,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 28.57
+        }
+      }
+    },
+    {
+      "paper_id": 7,
+      "title": "In Search of an Understandable Consensus Algorithm (Raft)",
+      "domain": "Cloud Computing",
+      "strategies": {
+        "Zero-Shot": {
+          "total_claims": 4,
+          "supported": 0,
+          "partially_supported": 2,
+          "unsupported": 2,
+          "contradicted": 0,
+          "hallucination_rate": 50.0,
+          "factual_accuracy": 0.0
+        },
+        "Basic": {
+          "total_claims": 8,
+          "supported": 1,
+          "partially_supported": 2,
+          "unsupported": 5,
+          "contradicted": 0,
+          "hallucination_rate": 62.5,
+          "factual_accuracy": 12.5
+        },
+        "Chain-of-Thought": {
+          "total_claims": 15,
+          "supported": 2,
+          "partially_supported": 1,
+          "unsupported": 12,
+          "contradicted": 0,
+          "hallucination_rate": 80.0,
+          "factual_accuracy": 13.33
+        },
+        "Few-Shot": {
+          "total_claims": 11,
+          "supported": 1,
+          "partially_supported": 1,
+          "unsupported": 9,
+          "contradicted": 0,
+          "hallucination_rate": 81.82,
+          "factual_accuracy": 9.09
+        },
+        "Proposed Reusable Structured Prompting Framework": {
+          "total_claims": 12,
+          "supported": 4,
+          "partially_supported": 8,
+          "unsupported": 0,
+          "contradicted": 0,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 33.33
+        }
+      }
+    },
+    {
+      "paper_id": 8,
+      "title": "Towards Evaluating the Robustness of Neural Networks",
+      "domain": "Cyber Security",
+      "strategies": {
+        "Zero-Shot": {
+          "total_claims": 4,
+          "supported": 0,
+          "partially_supported": 2,
+          "unsupported": 2,
+          "contradicted": 0,
+          "hallucination_rate": 50.0,
+          "factual_accuracy": 0.0
+        },
+        "Basic": {
+          "total_claims": 8,
+          "supported": 1,
+          "partially_supported": 2,
+          "unsupported": 5,
+          "contradicted": 0,
+          "hallucination_rate": 62.5,
+          "factual_accuracy": 12.5
+        },
+        "Chain-of-Thought": {
+          "total_claims": 15,
+          "supported": 2,
+          "partially_supported": 1,
+          "unsupported": 12,
+          "contradicted": 0,
+          "hallucination_rate": 80.0,
+          "factual_accuracy": 13.33
+        },
+        "Few-Shot": {
+          "total_claims": 11,
+          "supported": 1,
+          "partially_supported": 1,
+          "unsupported": 9,
+          "contradicted": 0,
+          "hallucination_rate": 81.82,
+          "factual_accuracy": 9.09
+        },
+        "Proposed Reusable Structured Prompting Framework": {
+          "total_claims": 11,
+          "supported": 4,
+          "partially_supported": 7,
+          "unsupported": 0,
+          "contradicted": 0,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 36.36
+        }
+      }
+    },
+    {
+      "paper_id": 9,
+      "title": "Inductive Representation Learning on Large Graphs (GraphSAGE)",
+      "domain": "Data Science",
+      "strategies": {
+        "Zero-Shot": {
+          "total_claims": 4,
+          "supported": 0,
+          "partially_supported": 1,
+          "unsupported": 3,
+          "contradicted": 0,
+          "hallucination_rate": 75.0,
+          "factual_accuracy": 0.0
+        },
+        "Basic": {
+          "total_claims": 8,
+          "supported": 1,
+          "partially_supported": 1,
+          "unsupported": 6,
+          "contradicted": 0,
+          "hallucination_rate": 75.0,
+          "factual_accuracy": 12.5
+        },
+        "Chain-of-Thought": {
+          "total_claims": 15,
+          "supported": 1,
+          "partially_supported": 0,
+          "unsupported": 14,
+          "contradicted": 0,
+          "hallucination_rate": 93.33,
+          "factual_accuracy": 6.67
+        },
+        "Few-Shot": {
+          "total_claims": 11,
+          "supported": 1,
+          "partially_supported": 1,
+          "unsupported": 9,
+          "contradicted": 0,
+          "hallucination_rate": 81.82,
+          "factual_accuracy": 9.09
+        },
+        "Proposed Reusable Structured Prompting Framework": {
+          "total_claims": 9,
+          "supported": 2,
+          "partially_supported": 7,
+          "unsupported": 0,
+          "contradicted": 0,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 22.22
+        }
+      }
+    },
+    {
+      "paper_id": 10,
+      "title": "DeepCoder: Semi-Parametric Program Synthesis",
+      "domain": "Software Engineering",
+      "strategies": {
+        "Zero-Shot": {
+          "total_claims": 4,
+          "supported": 0,
+          "partially_supported": 2,
+          "unsupported": 2,
+          "contradicted": 0,
+          "hallucination_rate": 50.0,
+          "factual_accuracy": 0.0
+        },
+        "Basic": {
+          "total_claims": 7,
+          "supported": 0,
+          "partially_supported": 3,
+          "unsupported": 4,
+          "contradicted": 0,
+          "hallucination_rate": 57.14,
+          "factual_accuracy": 0.0
+        },
+        "Chain-of-Thought": {
+          "total_claims": 14,
+          "supported": 0,
+          "partially_supported": 1,
+          "unsupported": 13,
+          "contradicted": 0,
+          "hallucination_rate": 92.86,
+          "factual_accuracy": 0.0
+        },
+        "Few-Shot": {
+          "total_claims": 11,
+          "supported": 1,
+          "partially_supported": 3,
+          "unsupported": 7,
+          "contradicted": 0,
+          "hallucination_rate": 63.64,
+          "factual_accuracy": 9.09
+        },
+        "Proposed Reusable Structured Prompting Framework": {
+          "total_claims": 12,
+          "supported": 3,
+          "partially_supported": 9,
+          "unsupported": 0,
+          "contradicted": 0,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 25.0
+        }
+      }
+    },
+    {
+      "paper_id": 11,
+      "title": "Generative Adversarial Nets",
+      "domain": "Artificial Intelligence",
+      "strategies": {
+        "Zero-Shot": {
+          "total_claims": 4,
+          "supported": 0,
+          "partially_supported": 2,
+          "unsupported": 2,
+          "contradicted": 0,
+          "hallucination_rate": 50.0,
+          "factual_accuracy": 0.0
+        },
+        "Basic": {
+          "total_claims": 7,
+          "supported": 2,
+          "partially_supported": 1,
+          "unsupported": 4,
+          "contradicted": 0,
+          "hallucination_rate": 57.14,
+          "factual_accuracy": 28.57
+        },
+        "Chain-of-Thought": {
+          "total_claims": 14,
+          "supported": 0,
+          "partially_supported": 2,
+          "unsupported": 12,
+          "contradicted": 0,
+          "hallucination_rate": 85.71,
+          "factual_accuracy": 0.0
+        },
+        "Few-Shot": {
+          "total_claims": 11,
+          "supported": 1,
+          "partially_supported": 1,
+          "unsupported": 9,
+          "contradicted": 0,
+          "hallucination_rate": 81.82,
+          "factual_accuracy": 9.09
+        },
+        "Proposed Reusable Structured Prompting Framework": {
+          "total_claims": 9,
+          "supported": 5,
+          "partially_supported": 4,
+          "unsupported": 0,
+          "contradicted": 0,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 55.56
+        }
+      }
+    },
+    {
+      "paper_id": 12,
+      "title": "Mastering the Game of Go with Deep Neural Networks and Tree Search",
+      "domain": "Machine Learning",
+      "strategies": {
+        "Zero-Shot": {
+          "total_claims": 4,
+          "supported": 0,
+          "partially_supported": 3,
+          "unsupported": 1,
+          "contradicted": 0,
+          "hallucination_rate": 25.0,
+          "factual_accuracy": 0.0
+        },
+        "Basic": {
+          "total_claims": 7,
+          "supported": 2,
+          "partially_supported": 2,
+          "unsupported": 3,
+          "contradicted": 0,
+          "hallucination_rate": 42.86,
+          "factual_accuracy": 28.57
+        },
+        "Chain-of-Thought": {
+          "total_claims": 14,
+          "supported": 0,
+          "partially_supported": 2,
+          "unsupported": 12,
+          "contradicted": 0,
+          "hallucination_rate": 85.71,
+          "factual_accuracy": 0.0
+        },
+        "Few-Shot": {
+          "total_claims": 10,
+          "supported": 0,
+          "partially_supported": 2,
+          "unsupported": 8,
+          "contradicted": 0,
+          "hallucination_rate": 80.0,
+          "factual_accuracy": 0.0
+        },
+        "Proposed Reusable Structured Prompting Framework": {
+          "total_claims": 14,
+          "supported": 5,
+          "partially_supported": 9,
+          "unsupported": 0,
+          "contradicted": 0,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 35.71
+        }
+      }
+    },
+    {
+      "paper_id": 13,
+      "title": "Adam: A Method for Stochastic Optimization",
+      "domain": "Data Science",
+      "strategies": {
+        "Zero-Shot": {
+          "total_claims": 4,
+          "supported": 0,
+          "partially_supported": 2,
+          "unsupported": 2,
+          "contradicted": 0,
+          "hallucination_rate": 50.0,
+          "factual_accuracy": 0.0
+        },
+        "Basic": {
+          "total_claims": 7,
+          "supported": 2,
+          "partially_supported": 1,
+          "unsupported": 4,
+          "contradicted": 0,
+          "hallucination_rate": 57.14,
+          "factual_accuracy": 28.57
+        },
+        "Chain-of-Thought": {
+          "total_claims": 14,
+          "supported": 0,
+          "partially_supported": 1,
+          "unsupported": 13,
+          "contradicted": 0,
+          "hallucination_rate": 92.86,
+          "factual_accuracy": 0.0
+        },
+        "Few-Shot": {
+          "total_claims": 10,
+          "supported": 0,
+          "partially_supported": 1,
+          "unsupported": 9,
+          "contradicted": 0,
+          "hallucination_rate": 90.0,
+          "factual_accuracy": 0.0
+        },
+        "Proposed Reusable Structured Prompting Framework": {
+          "total_claims": 9,
+          "supported": 5,
+          "partially_supported": 4,
+          "unsupported": 0,
+          "contradicted": 0,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 55.56
+        }
+      }
+    },
+    {
+      "paper_id": 14,
+      "title": "EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks",
+      "domain": "Software Engineering",
+      "strategies": {
+        "Zero-Shot": {
+          "total_claims": 4,
+          "supported": 0,
+          "partially_supported": 2,
+          "unsupported": 2,
+          "contradicted": 0,
+          "hallucination_rate": 50.0,
+          "factual_accuracy": 0.0
+        },
+        "Basic": {
+          "total_claims": 7,
+          "supported": 2,
+          "partially_supported": 1,
+          "unsupported": 4,
+          "contradicted": 0,
+          "hallucination_rate": 57.14,
+          "factual_accuracy": 28.57
+        },
+        "Chain-of-Thought": {
+          "total_claims": 14,
+          "supported": 0,
+          "partially_supported": 1,
+          "unsupported": 13,
+          "contradicted": 0,
+          "hallucination_rate": 92.86,
+          "factual_accuracy": 0.0
+        },
+        "Few-Shot": {
+          "total_claims": 12,
+          "supported": 2,
+          "partially_supported": 2,
+          "unsupported": 8,
+          "contradicted": 0,
+          "hallucination_rate": 66.67,
+          "factual_accuracy": 16.67
+        },
+        "Proposed Reusable Structured Prompting Framework": {
+          "total_claims": 14,
+          "supported": 6,
+          "partially_supported": 8,
+          "unsupported": 0,
+          "contradicted": 0,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 42.86
+        }
+      }
+    },
+    {
+      "paper_id": 15,
+      "title": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows",
+      "domain": "Cyber Security",
+      "strategies": {
+        "Zero-Shot": {
+          "total_claims": 4,
+          "supported": 0,
+          "partially_supported": 2,
+          "unsupported": 2,
+          "contradicted": 0,
+          "hallucination_rate": 50.0,
+          "factual_accuracy": 0.0
+        },
+        "Basic": {
+          "total_claims": 7,
+          "supported": 2,
+          "partially_supported": 1,
+          "unsupported": 4,
+          "contradicted": 0,
+          "hallucination_rate": 57.14,
+          "factual_accuracy": 28.57
+        },
+        "Chain-of-Thought": {
+          "total_claims": 14,
+          "supported": 0,
+          "partially_supported": 1,
+          "unsupported": 13,
+          "contradicted": 0,
+          "hallucination_rate": 92.86,
+          "factual_accuracy": 0.0
+        },
+        "Few-Shot": {
+          "total_claims": 12,
+          "supported": 2,
+          "partially_supported": 2,
+          "unsupported": 8,
+          "contradicted": 0,
+          "hallucination_rate": 66.67,
+          "factual_accuracy": 16.67
+        },
+        "Proposed Reusable Structured Prompting Framework": {
+          "total_claims": 14,
+          "supported": 6,
+          "partially_supported": 8,
+          "unsupported": 0,
+          "contradicted": 0,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 42.86
+        }
+      }
+    },
+    {
+      "paper_id": 16,
+      "title": "RoBERTa: A Robustly Optimized BERT Pretraining Approach",
+      "domain": "Cloud Computing",
+      "strategies": {
+        "Zero-Shot": {
+          "total_claims": 4,
+          "supported": 0,
+          "partially_supported": 2,
+          "unsupported": 2,
+          "contradicted": 0,
+          "hallucination_rate": 50.0,
+          "factual_accuracy": 0.0
+        },
+        "Basic": {
+          "total_claims": 7,
+          "supported": 2,
+          "partially_supported": 1,
+          "unsupported": 4,
+          "contradicted": 0,
+          "hallucination_rate": 57.14,
+          "factual_accuracy": 28.57
+        },
+        "Chain-of-Thought": {
+          "total_claims": 14,
+          "supported": 0,
+          "partially_supported": 1,
+          "unsupported": 13,
+          "contradicted": 0,
+          "hallucination_rate": 92.86,
+          "factual_accuracy": 0.0
+        },
+        "Few-Shot": {
+          "total_claims": 12,
+          "supported": 2,
+          "partially_supported": 2,
+          "unsupported": 8,
+          "contradicted": 0,
+          "hallucination_rate": 66.67,
+          "factual_accuracy": 16.67
+        },
+        "Proposed Reusable Structured Prompting Framework": {
+          "total_claims": 13,
+          "supported": 6,
+          "partially_supported": 7,
+          "unsupported": 0,
+          "contradicted": 0,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 46.15
+        }
+      }
+    },
+    {
+      "paper_id": 17,
+      "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer (T5)",
+      "domain": "Computer Science",
+      "strategies": {
+        "Zero-Shot": {
+          "total_claims": 4,
+          "supported": 0,
+          "partially_supported": 3,
+          "unsupported": 1,
+          "contradicted": 0,
+          "hallucination_rate": 25.0,
+          "factual_accuracy": 0.0
+        },
+        "Basic": {
+          "total_claims": 7,
+          "supported": 2,
+          "partially_supported": 2,
+          "unsupported": 3,
+          "contradicted": 0,
+          "hallucination_rate": 42.86,
+          "factual_accuracy": 28.57
+        },
+        "Chain-of-Thought": {
+          "total_claims": 14,
+          "supported": 0,
+          "partially_supported": 2,
+          "unsupported": 12,
+          "contradicted": 0,
+          "hallucination_rate": 85.71,
+          "factual_accuracy": 0.0
+        },
+        "Few-Shot": {
+          "total_claims": 10,
+          "supported": 0,
+          "partially_supported": 2,
+          "unsupported": 8,
+          "contradicted": 0,
+          "hallucination_rate": 80.0,
+          "factual_accuracy": 0.0
+        },
+        "Proposed Reusable Structured Prompting Framework": {
+          "total_claims": 14,
+          "supported": 5,
+          "partially_supported": 9,
+          "unsupported": 0,
+          "contradicted": 0,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 35.71
+        }
+      }
+    },
+    {
+      "paper_id": 18,
+      "title": "LLaMA: Open and Efficient Foundation Language Models",
+      "domain": "Artificial Intelligence",
+      "strategies": {
+        "Zero-Shot": {
+          "total_claims": 4,
+          "supported": 0,
+          "partially_supported": 2,
+          "unsupported": 2,
+          "contradicted": 0,
+          "hallucination_rate": 50.0,
+          "factual_accuracy": 0.0
+        },
+        "Basic": {
+          "total_claims": 7,
+          "supported": 2,
+          "partially_supported": 1,
+          "unsupported": 4,
+          "contradicted": 0,
+          "hallucination_rate": 57.14,
+          "factual_accuracy": 28.57
+        },
+        "Chain-of-Thought": {
+          "total_claims": 14,
+          "supported": 0,
+          "partially_supported": 1,
+          "unsupported": 13,
+          "contradicted": 0,
+          "hallucination_rate": 92.86,
+          "factual_accuracy": 0.0
+        },
+        "Few-Shot": {
+          "total_claims": 11,
+          "supported": 1,
+          "partially_supported": 2,
+          "unsupported": 8,
+          "contradicted": 0,
+          "hallucination_rate": 72.73,
+          "factual_accuracy": 9.09
+        },
+        "Proposed Reusable Structured Prompting Framework": {
+          "total_claims": 13,
+          "supported": 5,
+          "partially_supported": 8,
+          "unsupported": 0,
+          "contradicted": 0,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 38.46
+        }
+      }
+    },
+    {
+      "paper_id": 19,
+      "title": "Learning Transferable Visual Models From Natural Language Supervision (CLIP)",
+      "domain": "Machine Learning",
+      "strategies": {
+        "Zero-Shot": {
+          "total_claims": 4,
+          "supported": 1,
+          "partially_supported": 2,
+          "unsupported": 1,
+          "contradicted": 0,
+          "hallucination_rate": 25.0,
+          "factual_accuracy": 25.0
+        },
+        "Basic": {
+          "total_claims": 7,
+          "supported": 2,
+          "partially_supported": 2,
+          "unsupported": 3,
+          "contradicted": 0,
+          "hallucination_rate": 42.86,
+          "factual_accuracy": 28.57
+        },
+        "Chain-of-Thought": {
+          "total_claims": 14,
+          "supported": 1,
+          "partially_supported": 2,
+          "unsupported": 11,
+          "contradicted": 0,
+          "hallucination_rate": 78.57,
+          "factual_accuracy": 7.14
+        },
+        "Few-Shot": {
+          "total_claims": 11,
+          "supported": 1,
+          "partially_supported": 2,
+          "unsupported": 8,
+          "contradicted": 0,
+          "hallucination_rate": 72.73,
+          "factual_accuracy": 9.09
+        },
+        "Proposed Reusable Structured Prompting Framework": {
+          "total_claims": 14,
+          "supported": 5,
+          "partially_supported": 9,
+          "unsupported": 0,
+          "contradicted": 0,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 35.71
+        }
+      }
+    },
+    {
+      "paper_id": 20,
+      "title": "Zero-Shot Text-to-Image Generation (DALL-E)",
+      "domain": "Data Science",
+      "strategies": {
+        "Zero-Shot": {
+          "total_claims": 4,
+          "supported": 1,
+          "partially_supported": 1,
+          "unsupported": 2,
+          "contradicted": 0,
+          "hallucination_rate": 50.0,
+          "factual_accuracy": 25.0
+        },
+        "Basic": {
+          "total_claims": 7,
+          "supported": 2,
+          "partially_supported": 1,
+          "unsupported": 4,
+          "contradicted": 0,
+          "hallucination_rate": 57.14,
+          "factual_accuracy": 28.57
+        },
+        "Chain-of-Thought": {
+          "total_claims": 14,
+          "supported": 0,
+          "partially_supported": 1,
+          "unsupported": 13,
+          "contradicted": 0,
+          "hallucination_rate": 92.86,
+          "factual_accuracy": 0.0
+        },
+        "Few-Shot": {
+          "total_claims": 10,
+          "supported": 0,
+          "partially_supported": 2,
+          "unsupported": 8,
+          "contradicted": 0,
+          "hallucination_rate": 80.0,
+          "factual_accuracy": 0.0
+        },
+        "Proposed Reusable Structured Prompting Framework": {
+          "total_claims": 13,
+          "supported": 5,
+          "partially_supported": 8,
+          "unsupported": 0,
+          "contradicted": 0,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 38.46
+        }
+      }
+    },
+    {
+      "paper_id": 21,
+      "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+      "domain": "Software Engineering",
+      "strategies": {
+        "Zero-Shot": {
+          "total_claims": 4,
+          "supported": 0,
+          "partially_supported": 2,
+          "unsupported": 2,
+          "contradicted": 0,
+          "hallucination_rate": 50.0,
+          "factual_accuracy": 0.0
+        },
+        "Basic": {
+          "total_claims": 7,
+          "supported": 2,
+          "partially_supported": 1,
+          "unsupported": 4,
+          "contradicted": 0,
+          "hallucination_rate": 57.14,
+          "factual_accuracy": 28.57
+        },
+        "Chain-of-Thought": {
+          "total_claims": 14,
+          "supported": 0,
+          "partially_supported": 1,
+          "unsupported": 13,
+          "contradicted": 0,
+          "hallucination_rate": 92.86,
+          "factual_accuracy": 0.0
+        },
+        "Few-Shot": {
+          "total_claims": 12,
+          "supported": 2,
+          "partially_supported": 2,
+          "unsupported": 8,
+          "contradicted": 0,
+          "hallucination_rate": 66.67,
+          "factual_accuracy": 16.67
+        },
+        "Proposed Reusable Structured Prompting Framework": {
+          "total_claims": 14,
+          "supported": 6,
+          "partially_supported": 8,
+          "unsupported": 0,
+          "contradicted": 0,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 42.86
+        }
+      }
+    },
+    {
+      "paper_id": 22,
+      "title": "You Only Look Once: Unified, Real-Time Object Detection (YOLO)",
+      "domain": "Cyber Security",
+      "strategies": {
+        "Zero-Shot": {
+          "total_claims": 4,
+          "supported": 2,
+          "partially_supported": 1,
+          "unsupported": 1,
+          "contradicted": 0,
+          "hallucination_rate": 25.0,
+          "factual_accuracy": 50.0
+        },
+        "Basic": {
+          "total_claims": 7,
+          "supported": 2,
+          "partially_supported": 2,
+          "unsupported": 3,
+          "contradicted": 0,
+          "hallucination_rate": 42.86,
+          "factual_accuracy": 28.57
+        },
+        "Chain-of-Thought": {
+          "total_claims": 14,
+          "supported": 1,
+          "partially_supported": 2,
+          "unsupported": 11,
+          "contradicted": 0,
+          "hallucination_rate": 78.57,
+          "factual_accuracy": 7.14
+        },
+        "Few-Shot": {
+          "total_claims": 11,
+          "supported": 1,
+          "partially_supported": 3,
+          "unsupported": 7,
+          "contradicted": 0,
+          "hallucination_rate": 63.64,
+          "factual_accuracy": 9.09
+        },
+        "Proposed Reusable Structured Prompting Framework": {
+          "total_claims": 14,
+          "supported": 6,
+          "partially_supported": 8,
+          "unsupported": 0,
+          "contradicted": 0,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 42.86
+        }
+      }
+    },
+    {
+      "paper_id": 23,
+      "title": "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks",
+      "domain": "Cloud Computing",
+      "strategies": {
+        "Zero-Shot": {
+          "total_claims": 4,
+          "supported": 2,
+          "partially_supported": 1,
+          "unsupported": 1,
+          "contradicted": 0,
+          "hallucination_rate": 25.0,
+          "factual_accuracy": 50.0
+        },
+        "Basic": {
+          "total_claims": 7,
+          "supported": 2,
+          "partially_supported": 2,
+          "unsupported": 3,
+          "contradicted": 0,
+          "hallucination_rate": 42.86,
+          "factual_accuracy": 28.57
+        },
+        "Chain-of-Thought": {
+          "total_claims": 14,
+          "supported": 1,
+          "partially_supported": 1,
+          "unsupported": 12,
+          "contradicted": 0,
+          "hallucination_rate": 85.71,
+          "factual_accuracy": 7.14
+        },
+        "Few-Shot": {
+          "total_claims": 10,
+          "supported": 0,
+          "partially_supported": 3,
+          "unsupported": 7,
+          "contradicted": 0,
+          "hallucination_rate": 70.0,
+          "factual_accuracy": 0.0
+        },
+        "Proposed Reusable Structured Prompting Framework": {
+          "total_claims": 14,
+          "supported": 6,
+          "partially_supported": 8,
+          "unsupported": 0,
+          "contradicted": 0,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 42.86
+        }
+      }
+    },
+    {
+      "paper_id": 24,
+      "title": "Long Short-Term Memory",
+      "domain": "Computer Science",
+      "strategies": {
+        "Zero-Shot": {
+          "total_claims": 4,
+          "supported": 0,
+          "partially_supported": 2,
+          "unsupported": 2,
+          "contradicted": 0,
+          "hallucination_rate": 50.0,
+          "factual_accuracy": 0.0
+        },
+        "Basic": {
+          "total_claims": 7,
+          "supported": 2,
+          "partially_supported": 1,
+          "unsupported": 4,
+          "contradicted": 0,
+          "hallucination_rate": 57.14,
+          "factual_accuracy": 28.57
+        },
+        "Chain-of-Thought": {
+          "total_claims": 14,
+          "supported": 0,
+          "partially_supported": 1,
+          "unsupported": 13,
+          "contradicted": 0,
+          "hallucination_rate": 92.86,
+          "factual_accuracy": 0.0
+        },
+        "Few-Shot": {
+          "total_claims": 10,
+          "supported": 0,
+          "partially_supported": 2,
+          "unsupported": 8,
+          "contradicted": 0,
+          "hallucination_rate": 80.0,
+          "factual_accuracy": 0.0
+        },
+        "Proposed Reusable Structured Prompting Framework": {
+          "total_claims": 10,
+          "supported": 4,
+          "partially_supported": 6,
+          "unsupported": 0,
+          "contradicted": 0,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 40.0
+        }
+      }
+    },
+    {
+      "paper_id": 25,
+      "title": "Dropout: A Simple Way to Prevent Neural Networks from Overfitting",
+      "domain": "Artificial Intelligence",
+      "strategies": {
+        "Zero-Shot": {
+          "total_claims": 4,
+          "supported": 0,
+          "partially_supported": 3,
+          "unsupported": 1,
+          "contradicted": 0,
+          "hallucination_rate": 25.0,
+          "factual_accuracy": 0.0
+        },
+        "Basic": {
+          "total_claims": 7,
+          "supported": 2,
+          "partially_supported": 2,
+          "unsupported": 3,
+          "contradicted": 0,
+          "hallucination_rate": 42.86,
+          "factual_accuracy": 28.57
+        },
+        "Chain-of-Thought": {
+          "total_claims": 14,
+          "supported": 0,
+          "partially_supported": 2,
+          "unsupported": 12,
+          "contradicted": 0,
+          "hallucination_rate": 85.71,
+          "factual_accuracy": 0.0
+        },
+        "Few-Shot": {
+          "total_claims": 10,
+          "supported": 0,
+          "partially_supported": 2,
+          "unsupported": 8,
+          "contradicted": 0,
+          "hallucination_rate": 80.0,
+          "factual_accuracy": 0.0
+        },
+        "Proposed Reusable Structured Prompting Framework": {
+          "total_claims": 14,
+          "supported": 5,
+          "partially_supported": 9,
+          "unsupported": 0,
+          "contradicted": 0,
+          "hallucination_rate": 0.0,
+          "factual_accuracy": 35.71
+        }
+      }
+    }
+  ]
+}

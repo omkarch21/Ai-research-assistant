@@ -1,0 +1,6 @@
+Strategy,TotalClaims,Supported,PartiallySupported,Unsupported,Contradicted,HallucinationRatePct,FactualAccuracyPct,EvidenceCoveragePct,UnsupportedRatePct,CitationPrecisionPct,SchemaAdherencePct
+Zero-Shot,400,28,213,159,0,39.75,7.0,7.0,39.75,100.0,25.0
+Basic,707,183,154,370,0,52.33,25.88,25.88,52.33,100.0,41.67
+Chain-of-Thought,1407,27,152,1225,3,87.28,1.92,1.92,87.06,100.0,66.67
+Few-Shot,1095,91,196,805,3,73.79,8.31,8.31,73.52,100.0,66.67
+Proposed Reusable Structured Prompting Framework,1296,509,787,0,0,0.0,39.27,39.27,0.0,100.0,100.0

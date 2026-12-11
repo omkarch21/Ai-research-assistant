@@ -1,0 +1,10 @@
+experiment,questions,raw_claims,final_claims,raw_hallucination_rate,final_hallucination_rate,factual_accuracy,evidence_coverage,citation_precision,schema_adherence,answer_completeness,abstention_rate,missing_info_abstention_accuracy,avg_latency_ms
+E1: Zero-Shot Prompting,80,150,150,53.33,53.33,46.67,46.67,87.5,0.0,87.5,0.0,0.0,3.913
+E2: Basic Prompting,80,150,150,53.33,53.33,46.67,46.67,87.5,0.0,87.5,0.0,0.0,7.081
+E3: Few-Shot Prompting,80,150,150,53.33,53.33,46.67,46.67,87.5,0.0,87.5,0.0,0.0,5.666
+E4: Chain-of-Thought Prompting,80,150,150,53.33,53.33,46.67,46.67,87.5,0.0,87.5,0.0,0.0,3.858
+E5: RAG Only,80,125,125,40.8,40.8,59.2,59.2,100.0,0.0,87.5,0.0,0.0,1.829
+E6: RAG + Structured Prompting,80,72,72,2.78,2.78,97.22,97.22,100.0,100.0,100.0,12.5,100.0,1.2
+E7: RAG + Claim-Level Verification,80,125,74,40.8,0.0,100.0,100.0,100.0,0.0,95.0,7.5,60.0,1.791
+E8: RAG + Structured Prompting + Claim-Level Verification,80,72,70,2.78,0.0,100.0,100.0,100.0,100.0,100.0,12.5,100.0,1.151
+E9: Complete Proposed Framework with Confidence Filtering,80,72,69,2.78,0.0,100.0,100.0,100.0,100.0,98.75,13.75,100.0,1.198
