@@ -1,0 +1,6 @@
+strategy,total_answerable,fully_answered,partially_answered,complete_abstention,empty_final_answers,rejected_by_confidence_filter,rejected_by_retrieval_gating,answerable_coverage_pct,false_abstention_rate_pct,total_unanswerable,correct_unans_abstentions,incorrect_unans_answers,unans_abstention_recall_pct,unans_false_answer_rate_pct,raw_claims_total,raw_bad_claims,raw_hallucination_pct,delivered_claims_total,delivered_bad_claims,delivered_hallucination_pct
+Zero-Shot,224,120,77,27,11,0,0,87.95,12.05,56,1,55,1.79,98.21,296,70,23.65,296,70,23.65
+Basic,224,130,75,19,2,0,0,91.52,8.48,56,0,56,0.0,100.0,298,59,19.8,298,59,19.8
+Chain-of-Thought,224,116,90,18,3,0,0,91.96,8.04,56,2,54,3.57,96.43,309,80,25.89,309,80,25.89
+Few-Shot,224,119,82,23,11,0,0,89.73,10.27,56,0,56,0.0,100.0,287,60,20.91,287,60,20.91
+Proposed Reusable Structured Prompting Framework,224,178,0,46,0,6,10,79.46,20.54,56,56,0,100.0,0.0,338,49,14.5,304,0,0.0

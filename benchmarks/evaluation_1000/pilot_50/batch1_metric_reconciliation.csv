@@ -1,0 +1,6 @@
+strategy,papers,questions_evaluated,raw_claims_total,raw_bad_claims,raw_hallucination_pct,final_claims_total,final_supported,final_partial,final_bad_claims,final_hallucination_pct,citations_valid,citations_total,citation_precision_pct,citation_metric_caveat,answerable_answered,answerable_total,answer_completeness_pct,unans_abstained,unans_total,abstention_accuracy_pct,avg_latency_ms,total_tokens,reconciled_with_batch1_report
+Zero-Shot,20,200,201,48,23.88,201,123,30,48,23.88,177,177,100.0,Abstract-pointer only (not claim-level),138,160,86.25,1,40,2.50,784.31,54180,EXACT_MATCH
+Basic,20,200,205,41,20.00,205,134,30,41,20.00,188,188,100.0,Abstract-pointer only (not claim-level),148,160,92.50,0,40,0.00,600.96,53560,EXACT_MATCH
+Chain-of-Thought,20,200,216,56,25.93,216,124,36,56,25.93,186,186,100.0,Abstract-pointer only (not claim-level),147,160,91.88,1,40,2.50,616.01,55590,EXACT_MATCH
+Few-Shot,20,200,196,40,20.41,196,120,36,40,20.41,181,181,100.0,Abstract-pointer only (not claim-level),141,160,88.12,0,40,0.00,580.39,53990,EXACT_MATCH
+Proposed Reusable Structured Prompting Framework,20,200,242,37,15.29,225,219,0,6,2.67,274,274,100.0,Retrieved chunk citations (final_claims logged pre-ConfidenceFilter strip),131,160,81.88,40,40,100.00,3711.14,163108,EXACT_MATCH

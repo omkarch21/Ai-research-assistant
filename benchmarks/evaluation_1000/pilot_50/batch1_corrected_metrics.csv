@@ -1,0 +1,6 @@
+strategy,papers,questions,raw_claims,raw_bad,raw_halluc_pct,final_claims,final_supported,final_partial,final_bad,final_halluc_pct,citations_valid,citations_total,citation_prec_pct,completeness_pct,abstention_pct,avg_latency_ms,total_tokens
+Zero-Shot,20,200,201,48,23.88,201,123,30,48,23.88,177,177,100.0,86.25,2.5,784.31,54180
+Basic,20,200,205,41,20.0,205,134,30,41,20.0,188,188,100.0,92.5,0.0,600.96,53560
+Chain-of-Thought,20,200,216,56,25.93,216,124,36,56,25.93,186,186,100.0,91.88,2.5,616.01,55590
+Few-Shot,20,200,196,40,20.41,196,120,36,40,20.41,181,181,100.0,88.12,0.0,580.39,53990
+Proposed Reusable Structured Prompting Framework,20,200,242,37,15.29,219,219,0,0,0.0,274,274,100.0,81.88,100.0,3711.14,163108

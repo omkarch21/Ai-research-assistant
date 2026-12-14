@@ -96,5 +96,19 @@ The core scientific novelty of this project is the **Reusable Structured Prompti
 
 ---
 
+## 📊 Preliminary 50-Paper Gemini Pilot Status (28 / 50 Papers Completed — In Progress)
+
+> **Note:** The metrics below are **preliminary 28-paper results** (`Batch 1: 20` + `Batch 2: 8`) from the ongoing 50-paper `gemini-3.5-flash-lite` pilot (`dataset/evaluation_1000/`), **not** final 50-paper results. The remaining **22 papers** of the 50-paper pilot are incomplete (paused at the 500 RPD free-tier quota).
+
+- **Completed Papers:** `28 / 50` (`224` answerable questions + `56` unanswerable questions evaluated per strategy)
+- **Proposed Raw Hallucination Rate:** `14.50%` (`49 / 338` raw claims)
+- **Proposed Delivered Hallucination Rate:** `0.00%` (`0 / 304` delivered claims, based on automated verification)
+- **Answerable-Question Coverage:** `79.46%` (`178 / 224`)
+- **False Abstention Rate:** `20.54%` (`46 / 224`)
+- **Unanswerable Abstention Recall:** `100.00%` (`56 / 56`)
+- **Human Annotation Status:** Pending (required for human-grounded `ClaimVerifier` precision/recall and evidence retrieval recall; see `benchmarks/evaluation_1000/pilot_50/human_annotation_protocol.md`)
+
+---
+
 ## 📜 License
 This project is licensed under the MIT License.
