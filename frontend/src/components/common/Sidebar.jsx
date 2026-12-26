@@ -1,6 +1,7 @@
 import React from 'react';
 import { NavLink } from 'react-router-dom';
 import {
+  BarChart3,
   LayoutDashboard,
   User,
   BookOpen,
@@ -21,6 +22,11 @@ const Sidebar = ({ isMobileOpen, onMobileClose }) => {
       name: 'Dashboard',
       path: '/dashboard',
       icon: LayoutDashboard,
+    },
+    {
+      name: 'Research Results',
+      path: '/research-results',
+      icon: BarChart3,
     },
     {
       name: 'Paper Library',

@@ -56,13 +56,9 @@ app.include_router(api_router, prefix=settings.API_V1_STR)
 @app.on_event("startup")
 def startup_event():
     try:
-        from sqlalchemy import text
         from app.core.database import engine
-        with engine.connect() as conn:
-            cols = [row[1] for row in conn.execute(text("PRAGMA table_info(chat_messages)")).fetchall()]
-            if cols and "verification_json" not in cols:
-                conn.execute(text("ALTER TABLE chat_messages ADD COLUMN verification_json TEXT DEFAULT ''"))
-                conn.commit()
+        from app.db.migrations import upgrade_chat_messages_attribution
+        upgrade_chat_messages_attribution(engine)
     except Exception as e:
         logger.warning(f"Schema migration check warning: {e}")
     try:

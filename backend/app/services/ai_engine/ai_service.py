@@ -229,5 +229,176 @@ class AIService:
         )
         return chat_res.choices[0].message.content
 
+    async def generate_structured_json_completion(
+        self,
+        *,
+        system_prompt: str,
+        user_prompt: str,
+        model_id: str = "gemini-3.5-flash-lite",
+        temperature: float = 0.0,
+        max_tokens: int = 1024,
+        timeout_seconds: float = 30.0,
+    ) -> Dict[str, Any]:
+        """
+        Execute a structured JSON generation call matching Phase 28B C2/C3 settings.
+        Returns text, resolved model_id, token usage metadata (None when unavailable),
+        and explicit error categorization without silent substitutions.
+        """
+        if not self.client or self._quota_exhausted:
+            return {
+                "ok": False,
+                "text": None,
+                "model_id": model_id,
+                "input_tokens": None,
+                "output_tokens": None,
+                "total_tokens": None,
+                "error_type": "quota_exhausted" if self._quota_exhausted else "provider_unconfigured",
+                "error_message": (
+                    "Provider quota circuit-breaker active."
+                    if self._quota_exhausted
+                    else "AI provider API key is not configured."
+                ),
+            }
+
+        if self.is_vertex_express:
+            target_model = model_id or "gemini-3.5-flash-lite"
+            if "aiplatform.googleapis.com" in self.base_url:
+                url = f"https://aiplatform.googleapis.com/v1/publishers/google/models/{target_model}:generateContent"
+            else:
+                url = f"https://generativelanguage.googleapis.com/v1beta/models/{target_model}:generateContent"
+            payload: Dict[str, Any] = {
+                "systemInstruction": {"parts": [{"text": system_prompt}]},
+                "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
+                "generationConfig": {
+                    "temperature": temperature,
+                    "maxOutputTokens": max_tokens,
+                    "responseMimeType": "application/json",
+                },
+            }
+            headers = {"Content-Type": "application/json", "x-goog-api-key": self.api_key}
+            try:
+                async with httpx.AsyncClient(timeout=timeout_seconds) as client:
+                    resp = await client.post(url, json=payload, headers=headers)
+            except httpx.TimeoutException as exc:
+                return {
+                    "ok": False,
+                    "text": None,
+                    "model_id": target_model,
+                    "input_tokens": None,
+                    "output_tokens": None,
+                    "total_tokens": None,
+                    "error_type": "timeout",
+                    "error_message": f"Provider request timed out after {timeout_seconds}s: {exc}",
+                }
+            except Exception as exc:
+                return {
+                    "ok": False,
+                    "text": None,
+                    "model_id": target_model,
+                    "input_tokens": None,
+                    "output_tokens": None,
+                    "total_tokens": None,
+                    "error_type": "provider_error",
+                    "error_message": str(exc),
+                }
+
+            if resp.status_code == 429:
+                return {
+                    "ok": False,
+                    "text": None,
+                    "model_id": target_model,
+                    "input_tokens": None,
+                    "output_tokens": None,
+                    "total_tokens": None,
+                    "error_type": "rate_limit",
+                    "error_message": f"Provider rate limit exceeded (HTTP 429): {resp.text[:240]}",
+                }
+            if resp.status_code != 200:
+                return {
+                    "ok": False,
+                    "text": None,
+                    "model_id": target_model,
+                    "input_tokens": None,
+                    "output_tokens": None,
+                    "total_tokens": None,
+                    "error_type": f"http_{resp.status_code}",
+                    "error_message": f"Provider HTTP {resp.status_code}: {resp.text[:240]}",
+                }
+
+            data = resp.json()
+            candidates = data.get("candidates", [])
+            parts = candidates[0].get("content", {}).get("parts", []) if candidates else []
+            text = parts[0].get("text") if parts else None
+            usage = data.get("usageMetadata") or {}
+            in_tok = usage.get("promptTokenCount")
+            out_tok = usage.get("candidatesTokenCount")
+            tot_tok = usage.get("totalTokenCount")
+            if tot_tok is None and isinstance(in_tok, int) and isinstance(out_tok, int):
+                tot_tok = in_tok + out_tok
+            return {
+                "ok": bool(text),
+                "text": text,
+                "model_id": target_model,
+                "input_tokens": in_tok,
+                "output_tokens": out_tok,
+                "total_tokens": tot_tok,
+                "error_type": None if text else "empty_response",
+                "error_message": None if text else "Provider returned empty candidates.",
+            }
+
+        # OpenAI / OpenAI-compatible path
+        try:
+            target_model = self.model or model_id
+            chat_res = await self.client.chat.completions.create(
+                model=target_model,
+                messages=[
+                    {"role": "system", "content": system_prompt},
+                    {"role": "user", "content": user_prompt},
+                ],
+                response_format={"type": "json_object"},
+                temperature=temperature,
+                max_tokens=max_tokens,
+                timeout=timeout_seconds,
+            )
+            usage = getattr(chat_res, "usage", None)
+            in_tok = getattr(usage, "prompt_tokens", None) if usage else None
+            out_tok = getattr(usage, "completion_tokens", None) if usage else None
+            tot_tok = getattr(usage, "total_tokens", None) if usage else None
+            content = chat_res.choices[0].message.content if chat_res.choices else None
+            return {
+                "ok": bool(content),
+                "text": content,
+                "model_id": target_model,
+                "input_tokens": in_tok,
+                "output_tokens": out_tok,
+                "total_tokens": tot_tok,
+                "error_type": None if content else "empty_response",
+                "error_message": None if content else "Provider returned empty message.",
+            }
+        except RateLimitError as exc:
+            return {
+                "ok": False,
+                "text": None,
+                "model_id": self.model or model_id,
+                "input_tokens": None,
+                "output_tokens": None,
+                "total_tokens": None,
+                "error_type": "rate_limit",
+                "error_message": str(exc),
+            }
+        except Exception as exc:
+            err_name = type(exc).__name__.lower()
+            is_timeout = "timeout" in err_name or "timeout" in str(exc).lower()
+            return {
+                "ok": False,
+                "text": None,
+                "model_id": self.model or model_id,
+                "input_tokens": None,
+                "output_tokens": None,
+                "total_tokens": None,
+                "error_type": "timeout" if is_timeout else "provider_error",
+                "error_message": str(exc),
+            }
+
 
 ai_service = AIService()

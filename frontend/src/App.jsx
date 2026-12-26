@@ -20,6 +20,7 @@ import LiteratureReview from './pages/LiteratureReview';
 import ResearchGaps from './pages/ResearchGaps';
 import ExportCenter from './pages/ExportCenter';
 import BenchmarkDashboard from './pages/BenchmarkDashboard';
+import ResearchResults from './pages/ResearchResults';
 import Profile from './pages/Profile';
 
 function App() {
@@ -122,6 +123,16 @@ function App() {
                   <ProtectedRoute>
                     <DashboardLayout>
                       <BenchmarkDashboard />
+                    </DashboardLayout>
+                  </ProtectedRoute>
+                }
+              />
+              <Route
+                path="/research-results"
+                element={
+                  <ProtectedRoute>
+                    <DashboardLayout>
+                      <ResearchResults />
                     </DashboardLayout>
                   </ProtectedRoute>
                 }

@@ -37,6 +37,8 @@ class ChatMessage(Base):
     content = Column(Text, nullable=False)
     citations = Column(Text, nullable=True, default="")  # JSON string of source citations
     verification_json = Column(Text, nullable=True, default="")  # JSON string of VerifiedAnswerPayload
+    mode = Column(String(32), nullable=True, default="legacy")  # "quality" | "efficient" | "legacy"
+    attribution_json = Column(Text, nullable=True, default="")  # JSON string of AttributionPayload
 
     created_at = Column(
         DateTime(timezone=True),

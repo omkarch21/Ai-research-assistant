@@ -2,6 +2,7 @@ from typing import Any, Dict, List, Tuple
 import pypdf
 from app.core.logging_config import logger
 from app.services.pdf_engine.media_extractor import MediaExtractor
+from app.services.pdf_engine.paragraph_extractor import paragraph_extractor
 from app.services.pdf_engine.pdfplumber_parser import PdfPlumberParser
 from app.services.pdf_engine.pymupdf_parser import PyMuPDFParser
 from app.services.pdf_engine.section_extractor import SectionExtractor
@@ -80,7 +81,24 @@ class IntelligentPDFEngine:
             logger.warning(f"Tables extraction failed: {str(e)}")
             tables = []
 
-        # 4. Construct complete structured JSON output
+        # 4. Extract reading-order paragraph representation for structured attribution
+        try:
+            para_result = paragraph_extractor.extract_from_pdf(file_path)
+            para_dict = para_result.to_dict()
+        except Exception as e:
+            logger.warning(f"Paragraph extraction failed gracefully for {file_path}: {str(e)}")
+            para_dict = {
+                "document_version": "",
+                "extraction_engine": extraction_engine,
+                "extraction_status": "empty_or_unusable",
+                "ocr_required": False,
+                "message": f"Paragraph extraction unavailable: {str(e)}",
+                "page_count": len(pages_text),
+                "paragraph_count": 0,
+                "paragraphs": [],
+            }
+
+        # 5. Construct complete structured JSON output
         structured_data = {
             "metadata": {
                 "title": sections.get("title", ""),
@@ -107,6 +125,16 @@ class IntelligentPDFEngine:
             "section_pages": section_pages,
             "figures": figures,
             "tables": tables,
+            "paragraphs": para_dict["paragraphs"],
+            "paragraph_extraction": {
+                "document_version": para_dict["document_version"],
+                "extraction_engine": para_dict["extraction_engine"],
+                "extraction_status": para_dict["extraction_status"],
+                "ocr_required": para_dict["ocr_required"],
+                "message": para_dict["message"],
+                "page_count": para_dict["page_count"],
+                "paragraph_count": para_dict["paragraph_count"],
+            },
         }
 
         return structured_data

@@ -14,6 +14,10 @@ __pycache__/
 .ruff_cache/
 .venv/
 venv/
+*venv*/
+phase24_hf_cache/
+phase24_nli_venv/
+backend/phase24_*/
 *.log
 *.tmp
 
@@ -26,10 +30,28 @@ build/
 .vite/
 
 # Local SQLite DBs & Runtime Uploads
+*.db
 backend/*.db
 *.sqlite
 *.sqlite3
 backend/uploads/
+
+# Model weights, caches, and archives
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.zip
+
+# Excluded Research Experiments, Holdout Caches & Private Inputs
+research/
+benchmarks/external/
+benchmarks/evaluation_1000/pilot_50/gemini_cache.json
+benchmarks/evaluation_1000/pilot_50/gemini_requests.jsonl
+benchmarks/evaluation_1000/pilot_50/resume_state.json
+benchmarks/evaluation_1000/pilot_50/checkpoint_results.json
+benchmarks/evaluation_1000/pilot_50/batch2_results.json
+benchmarks/evaluation_1000/pilot_50/benchmark_results.json
 
 # Large 1,000-paper raw PDFs/texts (>2 GB exceeds GitHub limits; manifest/metadata/reports are tracked)
 dataset/evaluation_1000/papers/

@@ -316,3 +316,25 @@ def download_paper(
         filename=paper.filename,
         media_type="application/pdf",
     )
+
+
+@router.get(
+    "/{paper_id}/paragraphs",
+    summary="Get paragraph-preserving document extraction with provenance coordinates",
+)
+def get_paper_paragraphs(
+    paper_id: int,
+    db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_user),
+):
+    paper = get_paper_by_id(db, paper_id=paper_id, user_id=current_user.id)
+    if not paper:
+        raise HTTPException(
+            status_code=status.HTTP_404_NOT_FOUND,
+            detail="Research paper not found.",
+        )
+
+    from app.services.pdf_engine.paragraph_extractor import paragraph_extractor
+
+    extraction = paragraph_extractor.extract_from_stored_paper(paper)
+    return extraction.to_dict()

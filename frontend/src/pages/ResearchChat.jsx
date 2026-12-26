@@ -1,10 +1,11 @@
-import React, { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import api from '../services/api';
-import { useAuth } from '../context/AuthContext';
 import { useToast } from '../components/common/Toast';
-import LoadingSpinner from '../components/common/LoadingSpinner';
 import DepthSelector from '../components/papers/DepthSelector';
 import VerificationBadgePanel from '../components/papers/VerificationBadgePanel';
+import AttributionModeSelector from '../components/papers/AttributionModeSelector';
+import AttributionEvidencePanel from '../components/papers/AttributionEvidencePanel';
+import DocumentEvidenceDrawer from '../components/papers/DocumentEvidenceDrawer';
 import {
   MessageSquare,
   Send,
@@ -14,21 +15,21 @@ import {
   BookOpen,
   Bot,
   User as UserIcon,
-  ChevronRight,
   ExternalLink,
   Zap,
-  Check,
   Bookmark,
 } from 'lucide-react';
 
 const ResearchChat = () => {
-  const { user } = useAuth();
   const [sessions, setSessions] = useState([]);
   const [papers, setPapers] = useState([]);
   const [activeSession, setActiveSession] = useState(null);
   const [messages, setMessages] = useState([]);
   const [inputMessage, setInputMessage] = useState('');
+  const [selectedMode, setSelectedMode] = useState('quality');
   const [selectedDepth, setSelectedDepth] = useState('standard');
+  const [contextBudget, setContextBudget] = useState(null);
+  const [docDrawerEvidence, setDocDrawerEvidence] = useState(null);
   const [loading, setLoading] = useState(true);
   const [sending, setSending] = useState(false);
 
@@ -56,6 +57,9 @@ const ResearchChat = () => {
   useEffect(() => {
     if (activeSession) {
       fetchMessages(activeSession.id);
+      fetchContextBudget(activeSession.paper_id);
+    } else {
+      setContextBudget(null);
     }
   }, [activeSession]);
 
@@ -95,6 +99,16 @@ const ResearchChat = () => {
       setMessages(response.data);
     } catch (err) {
       addToast('Failed to load message thread.', 'error');
+    }
+  };
+
+  const fetchContextBudget = async (paperId) => {
+    if (!paperId) return;
+    try {
+      const response = await api.get(`/chat/papers/${paperId}/context-budget`);
+      setContextBudget(response.data);
+    } catch {
+      setContextBudget(null);
     }
   };
 
@@ -158,10 +172,14 @@ const ResearchChat = () => {
     setMessages((prev) => [...prev, tempUserMsg]);
 
     try {
-      const response = await api.post(`/chat/sessions/${activeSession.id}/send`, {
+      const payload = {
         content,
-        depth: selectedDepth,
-      });
+        mode: selectedMode,
+      };
+      if (selectedMode === 'legacy') {
+        payload.depth = selectedDepth;
+      }
+      const response = await api.post(`/chat/sessions/${activeSession.id}/send`, payload);
 
       // Replace optimistic message and append assistant response
       setMessages((prev) => [
@@ -288,9 +306,44 @@ const ResearchChat = () => {
           )}
         </div>
 
+        {/* Mobile Session Switcher */}
+        <div className="md:hidden px-4 py-2 border-b border-slate-200 dark:border-slate-800 bg-slate-100/50 dark:bg-slate-900/50 flex items-center gap-2 shrink-0">
+          <select
+            aria-label="Mobile chat session selector"
+            value={activeSession?.id || ''}
+            onChange={(e) => {
+              const found = sessions.find((s) => String(s.id) === e.target.value);
+              if (found) setActiveSession(found);
+            }}
+            className="flex-1 px-2.5 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-[11px] text-slate-800 dark:text-slate-200"
+          >
+            {sessions.length === 0 ? (
+              <option value="">Select paper to start chat</option>
+            ) : (
+              sessions.map((s) => (
+                <option key={s.id} value={s.id}>
+                  {s.title}
+                </option>
+              ))
+            )}
+          </select>
+          <button
+            type="button"
+            onClick={() => createNewSession()}
+            disabled={isCreating || papers.length === 0}
+            className="px-2.5 py-1.5 rounded-lg bg-brand-600 text-white text-[11px] font-bold shrink-0 disabled:opacity-50"
+          >
+            + Chat
+          </button>
+        </div>
+
         {/* Message Feed Area */}
         <div className="flex-1 overflow-y-auto p-4 sm:p-6 space-y-6">
-          {!activeSession ? (
+          {loading ? (
+            <div className="py-20 text-center text-xs text-slate-500">
+              Loading research sessions...
+            </div>
+          ) : !activeSession ? (
             <div className="py-20 text-center space-y-4">
               <div className="w-16 h-16 mx-auto rounded-3xl bg-brand-500/10 text-brand-500 flex items-center justify-center">
                 <Bot className="w-8 h-8" />
@@ -361,37 +414,46 @@ const ResearchChat = () => {
                     {msg.content}
                   </div>
 
-                  {/* Claim-Level Verification & Abstention Panel */}
-                  {msg.role === 'assistant' && msg.verification && (
-                    <VerificationBadgePanel verification={msg.verification} />
-                  )}
+                  {/* Attribution (Quality C3 / Efficient C2) vs Legacy Verification */}
+                  {msg.role === 'assistant' && msg.attribution ? (
+                    <AttributionEvidencePanel
+                      attribution={msg.attribution}
+                      onViewInDocument={(item) => setDocDrawerEvidence(item)}
+                      onSwitchMode={(nextMode) => setSelectedMode(nextMode)}
+                    />
+                  ) : (
+                    <>
+                      {msg.role === 'assistant' && msg.verification && (
+                        <VerificationBadgePanel verification={msg.verification} />
+                      )}
 
-                  {/* Citations Cards */}
-                  {msg.citations && msg.citations.length > 0 && (
-                    <div className="space-y-1.5">
-                      <p className="text-[10px] font-bold text-slate-400 uppercase tracking-wider flex items-center">
-                        <Bookmark className="w-3 h-3 mr-1 text-brand-500" />
-                        Paper Source Citations:
-                      </p>
-                      {msg.citations.map((cit, cIdx) => (
-                        <div
-                          key={cIdx}
-                          className="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-[11px] space-y-1"
-                        >
-                          <div className="flex items-center justify-between font-bold text-brand-600 dark:text-brand-400">
-                            <span>{cit.section}</span>
-                            {cit.page ? (
-                              <span className="text-slate-400 text-[10px]">Page {cit.page}</span>
-                            ) : (
-                              <span className="text-slate-400 text-[10px]">Document Section</span>
-                            )}
-                          </div>
-                          <p className="text-slate-600 dark:text-slate-400 italic">
-                            "{cit.excerpt}"
+                      {msg.citations && msg.citations.length > 0 && (
+                        <div className="space-y-1.5">
+                          <p className="text-[10px] font-bold text-slate-400 uppercase tracking-wider flex items-center">
+                            <Bookmark className="w-3 h-3 mr-1 text-brand-500" />
+                            Paper Source Citations:
                           </p>
+                          {msg.citations.map((cit, cIdx) => (
+                            <div
+                              key={cIdx}
+                              className="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-[11px] space-y-1"
+                            >
+                              <div className="flex items-center justify-between font-bold text-brand-600 dark:text-brand-400">
+                                <span>{cit.section}</span>
+                                {cit.page ? (
+                                  <span className="text-slate-400 text-[10px]">Page {cit.page}</span>
+                                ) : (
+                                  <span className="text-slate-400 text-[10px]">Document Section</span>
+                                )}
+                              </div>
+                              <p className="text-slate-600 dark:text-slate-400 italic">
+                                &ldquo;{cit.excerpt}&rdquo;
+                              </p>
+                            </div>
+                          ))}
                         </div>
-                      ))}
-                    </div>
+                      )}
+                    </>
                   )}
                 </div>
               </div>
@@ -417,12 +479,20 @@ const ResearchChat = () => {
         {/* Query Input Bar */}
         {activeSession && (
           <div className="p-4 border-t border-slate-200 dark:border-slate-800 bg-slate-100/40 dark:bg-slate-900/40 shrink-0 space-y-3">
-            {/* Depth Selector Bar */}
-            <DepthSelector
-              selectedDepth={selectedDepth}
-              onSelectDepth={setSelectedDepth}
+            <AttributionModeSelector
+              selectedMode={selectedMode}
+              onSelectMode={setSelectedMode}
+              contextBudget={contextBudget}
               disabled={sending}
             />
+
+            {selectedMode === 'legacy' && (
+              <DepthSelector
+                selectedDepth={selectedDepth}
+                onSelectDepth={setSelectedDepth}
+                disabled={sending}
+              />
+            )}
 
             {/* Quick Pills Bar above input */}
             <div className="flex items-center space-x-2 overflow-x-auto pb-1 text-[11px]">
@@ -462,6 +532,13 @@ const ResearchChat = () => {
           </div>
         )}
       </div>
+
+      <DocumentEvidenceDrawer
+        isOpen={Boolean(docDrawerEvidence)}
+        onClose={() => setDocDrawerEvidence(null)}
+        paper={activePaper}
+        selectedEvidence={docDrawerEvidence}
+      />
     </div>
   );
 };
